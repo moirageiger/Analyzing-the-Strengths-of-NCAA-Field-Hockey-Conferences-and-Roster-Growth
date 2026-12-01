@@ -1,0 +1,1178 @@
+athlete_id,first_name,last_name,school,fh_conference,division,position_group,cluster
+fh_e09ea1f734d0,Delphine,Ayitey-Hammond,California,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_625cf4f0e51e,Cassidy,Puleo,California,Atlantic Coast Conference,D1,Defender,0
+fh_7a08a1c32f5c,Liz,Klompmaker,California,Atlantic Coast Conference,D1,Forward,1
+fh_2d81fe6e7008,Morgan,Kallmann,California,Atlantic Coast Conference,D1,Forward,0
+fh_a08f10b5185d,Holly,Pears,California,Atlantic Coast Conference,D1,Forward,1
+fh_6757a6b5517c,Josefina,Moyano,California,Atlantic Coast Conference,D1,Midfielder,1
+fh_c4364b0e6b21,Maya,Hoepfner,California,Atlantic Coast Conference,D1,Midfielder,1
+fh_88f7c94a32ae,Olivia,Sharratt,California,Atlantic Coast Conference,D1,Forward,1
+fh_d842dba64cf7,Lieve,Schalk,California,Atlantic Coast Conference,D1,Midfielder,1
+fh_56325727b09f,Anika,Miedema,California,Atlantic Coast Conference,D1,Midfielder,0
+fh_59b159a64a12,Jaiya,Labana,California,Atlantic Coast Conference,D1,Midfielder,0
+fh_3715ffb5008a,Victoria,Beiro,California,Atlantic Coast Conference,D1,Defender,0
+fh_7c3f94ebdd99,Zara,Schmitz,California,Atlantic Coast Conference,D1,Forward,1
+fh_c14e55d41fbf,Mia,DiGiulio,California,Atlantic Coast Conference,D1,Midfielder,1
+fh_747a7a45e145,Jessica,Lewis,California,Atlantic Coast Conference,D1,Midfielder,1
+fh_a3253a710e6f,Is,Panikowski,California,Atlantic Coast Conference,D1,Forward,0
+fh_7ef1cbb47508,Elizabeth,Edmonston,California,Atlantic Coast Conference,D1,Forward,0
+fh_6e0a910bea1b,Hannah,Ward,California,Atlantic Coast Conference,D1,Forward,0
+fh_c5e4239754f2,Emma,Becker,California,Atlantic Coast Conference,D1,Defender,1
+fh_450dd8e55881,Lauren,Halenkamp,California,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_83b1cf367765,Audrey,Post,California,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_6202ed60275b,Tina,Jolly,California,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_8afeef2ad236,Charly,Bruder,North Carolina,Atlantic Coast Conference,D1,Forward,1
+fh_a05be05fbd08,Kara,Heck,North Carolina,Atlantic Coast Conference,D1,Forward,1
+fh_714ecf8334d8,Sanne,Hak,North Carolina,Atlantic Coast Conference,D1,Midfielder,1
+fh_42d786c6b9ed,Coco,Courtright,North Carolina,Atlantic Coast Conference,D1,Midfielder,1
+fh_fba875cdf729,Reese,Anetsberger,North Carolina,Atlantic Coast Conference,D1,Forward,1
+fh_835cc280e1ea,Jenna,Narleski,North Carolina,Atlantic Coast Conference,D1,Midfielder,0
+fh_027282156328,Ryleigh,Heck,North Carolina,Atlantic Coast Conference,D1,Forward,1
+fh_77003fc45ad3,Sietske,Brüning,North Carolina,Atlantic Coast Conference,D1,Midfielder,1
+fh_a74c76e24826,Olivia,Anderson,North Carolina,Atlantic Coast Conference,D1,Forward,0
+fh_00c2ab03332d,Sylvie,Notine,North Carolina,Atlantic Coast Conference,D1,Midfielder,0
+fh_728a68e91fbd,Merritt,Skubisz,North Carolina,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_ab0f61c1d1d7,Ella,Barbacci,North Carolina,Atlantic Coast Conference,D1,Midfielder,0
+fh_fb6a7c75c72a,Katie,Wimmer,North Carolina,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_e7ae1df1e52f,Ruby,Butterfield,Wake Forest,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_9a968586cc66,Brenna,Campagna,Wake Forest,Atlantic Coast Conference,D1,Midfielder,0
+fh_14d03dee80a5,Lexi,Causa,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_31ac3b6c9223,Calista,Boos,Wake Forest,Atlantic Coast Conference,D1,Midfielder,0
+fh_f345e9b5c2cf,Georgia,Pollock,Wake Forest,Atlantic Coast Conference,D1,Midfielder,0
+fh_07af0dfc9364,Ava,Moore,Wake Forest,Atlantic Coast Conference,D1,Midfielder,1
+fh_31c6446d8c28,Penelope,Kousouris,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_358ae39862b3,Lauren,Storey,Wake Forest,Atlantic Coast Conference,D1,Forward,1
+fh_f3564bc49858,Rory,Heslin,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_d73c9912a4c1,Sarah,Mudd,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_9bd6b4c54031,Brooke,Bettencourt,Wake Forest,Atlantic Coast Conference,D1,Midfielder,1
+fh_32a805ab4b98,Amelia,Frey,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_ddc951f0acd4,Lena,Keller,Wake Forest,Atlantic Coast Conference,D1,Midfielder,1
+fh_7780ebe9a60a,Rachel,Thetford,Wake Forest,Atlantic Coast Conference,D1,Forward,0
+fh_6e4e94b7e580,Mia,Schoenbeck,Wake Forest,Atlantic Coast Conference,D1,Midfielder,1
+fh_e25a5721d549,Georgia,Leary,Wake Forest,Atlantic Coast Conference,D1,Midfielder,0
+fh_7337df9fb56a,Florence,Tuthill,Wake Forest,Atlantic Coast Conference,D1,Midfielder,1
+fh_66845f4ef4f0,Caroline,Grebe,Wake Forest,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_7d428d4a4f57,Ellie,Todd,Wake Forest,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_c496717257d0,Jessie,Eiselin,Syracuse,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_8e9b60a4b3d6,Hattie,Madden,Syracuse,Atlantic Coast Conference,D1,Forward,1
+fh_232b99f64497,Sarah,Smalley,Syracuse,Atlantic Coast Conference,D1,Forward,0
+fh_ddff1af2176d,Bo,Madden,Syracuse,Atlantic Coast Conference,D1,Midfielder,1
+fh_8b04e4166c31,Aiden,Drabick,Syracuse,Atlantic Coast Conference,D1,Midfielder,1
+fh_143e37dda10a,Catalina,Pravda,Syracuse,Atlantic Coast Conference,D1,Forward,0
+fh_69f35d842acf,Sammie,Goin,Syracuse,Atlantic Coast Conference,D1,Midfielder,0
+fh_1276240583fa,Bo,van Kempen,Syracuse,Atlantic Coast Conference,D1,Defender,1
+fh_4ba9e90961ca,Danique,Schuurman,Syracuse,Atlantic Coast Conference,D1,Defender,1
+fh_a83ab478a917,Ally,Snyder,Syracuse,Atlantic Coast Conference,D1,Forward,0
+fh_0075c026779a,Grace,O'Connor,Syracuse,Atlantic Coast Conference,D1,Defender,0
+fh_4495f0fd3e4d,Phoebe,Hall,Syracuse,Atlantic Coast Conference,D1,Defender,0
+fh_9680339c8f63,Aubrey,Turner,Syracuse,Atlantic Coast Conference,D1,Forward,1
+fh_ded0c29e9d11,Tane,King,Syracuse,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_36f5777bcd84,Gloria,Allen,Vermont,America East Conference,D1,Midfielder,0
+fh_e0f6f92db39e,Fiona,McMahon,Vermont,America East Conference,D1,Midfielder,0
+fh_db413697e617,Lara,Cleophas,Vermont,America East Conference,D1,Midfielder,0
+fh_30a276ff6440,Emily,Weaver,Vermont,America East Conference,D1,Forward,0
+fh_839f448457f8,Alicia,Battistelli,Vermont,America East Conference,D1,Midfielder,0
+fh_68b0a8cf1fbe,Veerle,Nijhuis,Vermont,America East Conference,D1,Midfielder,0
+fh_c86225f7c82b,Abby,Wilber,Vermont,America East Conference,D1,Defender,0
+fh_c392fad8f918,Sophia,Lefranc,Vermont,America East Conference,D1,Midfielder,0
+fh_0b9a133b0116,Maddie,Priestly,Vermont,America East Conference,D1,Forward,0
+fh_c94ec646f3d4,Maya,Bilanin,Vermont,America East Conference,D1,Forward,0
+fh_bd1d92c7ba3f,Maddy,Weaver,Vermont,America East Conference,D1,Defender,0
+fh_bb1c9f8a10ac,Addie,DelOrefice,Vermont,America East Conference,D1,Midfielder,0
+fh_c114cf4d22ce,Consu,de Castro,Vermont,America East Conference,D1,Forward,0
+fh_62409c95ef39,Mora,Fernandez de Oliveira,Vermont,America East Conference,D1,Forward,0
+fh_93759a82c062,Klara,Mikulaskova,Vermont,America East Conference,D1,Defender,0
+fh_a71fec56acdf,Kate,Stockwell,Vermont,America East Conference,D1,Forward,0
+fh_49f915b71c89,Ila,Gunner,Vermont,America East Conference,D1,Goalkeeper,0
+fh_71a9927995ff,Merle,Vaandrager,Vermont,America East Conference,D1,Goalkeeper,0
+fh_295f9d37d941,Madison,Beach,Duke,Atlantic Coast Conference,D1,Midfielder,1
+fh_3a039cd82b55,Kyle,Massey,Duke,Atlantic Coast Conference,D1,Forward,0
+fh_fbb4264e8828,Sofia,Fidalgo Schioppa,Duke,Atlantic Coast Conference,D1,Midfielder,0
+fh_d7bf06693bbc,Maggie,Kondrath,Duke,Atlantic Coast Conference,D1,Forward,1
+fh_2e130cbb7ebb,Alaina,McVeigh,Duke,Atlantic Coast Conference,D1,Forward,1
+fh_8aaabb2e43d0,Kate,Donnellan,Duke,Atlantic Coast Conference,D1,Forward,0
+fh_cd1b241879bb,Gracie,Butler,Duke,Atlantic Coast Conference,D1,Forward,0
+fh_3a747ccc2c05,Julia,Boehringer,Duke,Atlantic Coast Conference,D1,Midfielder,1
+fh_9a3f3f98a87f,Paige,Bitting,Duke,Atlantic Coast Conference,D1,Midfielder,1
+fh_0711e6c6df25,Issy,Carey,Duke,Atlantic Coast Conference,D1,Forward,0
+fh_6544e7f9ca1c,Brynn,Crouse,Duke,Atlantic Coast Conference,D1,Midfielder,0
+fh_e33d68a517d1,Abigail,Spear,Duke,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_5e4b4c1d135f,Kaiya,Chepow,Duke,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_b450480e75e1,Brooke,Borzymowski,Duke,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_262830e32b95,Sophia,Sisco,Boston College,Atlantic Coast Conference,D1,Midfielder,1
+fh_196bc1a916e5,Klara,Mueffelmann,Boston College,Atlantic Coast Conference,D1,Forward,1
+fh_a2668c717506,Alex,De Cain,Boston College,Atlantic Coast Conference,D1,Midfielder,1
+fh_473a4a343652,Martina,Giacchino,Boston College,Atlantic Coast Conference,D1,Midfielder,1
+fh_d45a35abf3d4,Madeline,Leigh,Boston College,Atlantic Coast Conference,D1,Defender,1
+fh_12c6c9fdbb52,Maisy,Ricciardelli,Boston College,Atlantic Coast Conference,D1,Midfielder,0
+fh_160deba5696a,Caroline,Chisholm,Boston College,Atlantic Coast Conference,D1,Forward,0
+fh_6500b2e70a5f,Lilly,Pergola,Boston College,Atlantic Coast Conference,D1,Defender,0
+fh_55d1f2af2e92,Kate,Bock,Boston College,Atlantic Coast Conference,D1,Forward,0
+fh_ab620adadf82,Mia,Garber,Boston College,Atlantic Coast Conference,D1,Forward,1
+fh_b65f54808381,Maeve,Seeger,Boston College,Atlantic Coast Conference,D1,Midfielder,1
+fh_7f8f8704bb9e,Madelieve,Drion,Boston College,Atlantic Coast Conference,D1,Forward,1
+fh_4f7981ec0eb9,Ava,Meehan,Boston College,Atlantic Coast Conference,D1,Forward,0
+fh_a4034bbc79ef,Caroline,Powell,Boston College,Atlantic Coast Conference,D1,Defender,0
+fh_dee90945b681,Eva,Kluskens,Boston College,Atlantic Coast Conference,D1,Midfielder,1
+fh_47515a19b620,Kike,Van der Veen,Boston College,Atlantic Coast Conference,D1,Defender,0
+fh_06b92a109b24,Carine,Van Wiechen,Boston College,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_f115edd667db,Charlotte,Kramer,Boston College,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_c38c4a004f75,Alessia,Cicuto,Louisville,Atlantic Coast Conference,D1,Goalkeeper,0
+fh_7c5a3d79bb99,Emily,Young,Louisville,Atlantic Coast Conference,D1,Goalkeeper,1
+fh_6ed82224cf82,Megan,Mauzy,Louisville,Atlantic Coast Conference,D1,Midfielder,0
+fh_ccb630d688f3,Lauren,Masters,Louisville,Atlantic Coast Conference,D1,Forward,1
+fh_652deb035690,Gigi,Edwards,Louisville,Atlantic Coast Conference,D1,Forward,0
+fh_46a5bca607a3,Aubreigh,Uba,Louisville,Atlantic Coast Conference,D1,Midfielder,0
+fh_e986056ae340,Gracie,Potter,Louisville,Atlantic Coast Conference,D1,Midfielder,1
+fh_36aa77c2a3e2,Tatum,Bohnert,Louisville,Atlantic Coast Conference,D1,Midfielder,0
+fh_6c0595eaa38f,Jaelen,Perez,Louisville,Atlantic Coast Conference,D1,Midfielder,0
+fh_d415876b5475,Izzy,Bianco,Louisville,Atlantic Coast Conference,D1,Midfielder,1
+fh_88092079f46d,Chloe,Cuzzupe,Louisville,Atlantic Coast Conference,D1,Midfielder,1
+fh_f97ef109054c,Tyler,Everslage,Louisville,Atlantic Coast Conference,D1,Forward,1
+fh_420f0cb8a95e,Rylie,Wollerton,Louisville,Atlantic Coast Conference,D1,Forward,1
+fh_0de92a4f4c2a,Megan,Smith,Bryant,America East Conference,D1,Forward,1
+fh_9147a21ac050,Lauren,Rothwell,Bryant,America East Conference,D1,Forward,0
+fh_1a312afb8cbf,Elsa,Bishop,Bryant,America East Conference,D1,Defender,1
+fh_efab80d0f977,Natalie,Griffin,Bryant,America East Conference,D1,Midfielder,1
+fh_d7eb6c304ed1,Emerson,Johnson,Bryant,America East Conference,D1,Midfielder,1
+fh_9777b4f03b60,Kerin,Birch,Bryant,America East Conference,D1,Midfielder,1
+fh_1432c38454f9,India,Hayes,Bryant,America East Conference,D1,Forward,0
+fh_255ffd0192e6,Ellie,Picard,Bryant,America East Conference,D1,Midfielder,0
+fh_415abd026b86,Elyse,Bouchard,Bryant,America East Conference,D1,Forward,1
+fh_489a470a12ab,Callie,Caito,Bryant,America East Conference,D1,Forward,1
+fh_1e3e53f8a6ee,Julie,Diderich,Bryant,America East Conference,D1,Midfielder,0
+fh_5ad96701c1a0,Maud,van Lierop,Bryant,America East Conference,D1,Goalkeeper,1
+fh_f45c16e1e1c4,Sara,DeSousa,Bryant,America East Conference,D1,Goalkeeper,0
+fh_4a3d84426904,Sophia,Schoonmaker,UAlbany,America East Conference,D1,Forward,1
+fh_58b56a8a64ab,Sarah,Salameh,UAlbany,America East Conference,D1,Midfielder,0
+fh_d0fb281fb982,Rylee,Zunic,UAlbany,America East Conference,D1,Forward,0
+fh_7107c0cf3200,Jette,Kurz,UAlbany,America East Conference,D1,Forward,1
+fh_65d330d2dc07,Olivia,Bell,UAlbany,America East Conference,D1,Midfielder,1
+fh_54c6c5ef664a,Mara,Küskes,UAlbany,America East Conference,D1,Defender,1
+fh_5dfbdf737d08,Emma,Peeters,UAlbany,America East Conference,D1,Goalkeeper,1
+fh_d89616840936,Nina,Faupel,UAlbany,America East Conference,D1,Goalkeeper,0
+fh_2b387c4f13dd,Addison,MacNeil,New Hampshire,America East Conference,D1,Midfielder,1
+fh_89fb32cba121,Brecken,Calcari,New Hampshire,America East Conference,D1,Forward,0
+fh_427898c9cdeb,Morgan,Valeri,New Hampshire,America East Conference,D1,Forward,0
+fh_1b0452c8b722,Molly-Kate,Dempsey,New Hampshire,America East Conference,D1,Forward,0
+fh_fcb1401ff395,Marlijn,Swaan,New Hampshire,America East Conference,D1,Midfielder,1
+fh_d32c1acd9f5b,Tasmin,Cookman,New Hampshire,America East Conference,D1,Forward,1
+fh_e8e254e6ec74,Madilynn,Clark,New Hampshire,America East Conference,D1,Midfielder,0
+fh_a90ce389d67d,Kerigan,Ross,New Hampshire,America East Conference,D1,Goalkeeper,0
+fh_bbcf954beefa,Louette,Petiet,New Hampshire,America East Conference,D1,Midfielder,1
+fh_d1af1d791f4f,Makayla,Clark,New Hampshire,America East Conference,D1,Forward,0
+fh_aa30674a6186,Emily,Layton,New Hampshire,America East Conference,D1,Midfielder,0
+fh_93cc8acf83ff,Nicole,Poulakis,New Hampshire,America East Conference,D1,Forward,1
+fh_606c04bcce29,Abigail,Armlin,New Hampshire,America East Conference,D1,Midfielder,1
+fh_b7903bdf3e43,Julia,Graves,New Hampshire,America East Conference,D1,Midfielder,0
+fh_86cba2aaa388,Kathelijne,Knuttel,New Hampshire,America East Conference,D1,Midfielder,1
+fh_daea97d7b766,Abby,Johnson,New Hampshire,America East Conference,D1,Goalkeeper,1
+fh_83ba1a00964f,Christina,Wagner,UMass Lowell,America East Conference,D1,Midfielder,1
+fh_0b5cbaefe0af,Kathryn,Guertin,UMass Lowell,America East Conference,D1,Forward,0
+fh_eb695d5d8a9c,Karli,Penrod,UMass Lowell,America East Conference,D1,Forward,0
+fh_ff527fa976be,Florine,Gerrits,UMass Lowell,America East Conference,D1,Midfielder,1
+fh_d13a9129b41b,Lindsey,McGurl,UMass Lowell,America East Conference,D1,Forward,0
+fh_62d1314e6b89,Karlijn,Kerkhof,UMass Lowell,America East Conference,D1,Midfielder,1
+fh_24e05d87951c,Ava,Clarke,UMass Lowell,America East Conference,D1,Forward,1
+fh_97ac7993b222,Madison,Leeper,UMass Lowell,America East Conference,D1,Forward,1
+fh_1b7740237fec,Helena,Herlocher,UMass Lowell,America East Conference,D1,Midfielder,0
+fh_07abab6b6536,Alexa,Guarneri,UMass Lowell,America East Conference,D1,Forward,0
+fh_e3d99f7bfb90,Alice,Van Hemelen,UMass Lowell,America East Conference,D1,Midfielder,1
+fh_5eabc57ea0ad,Audrey,Carter,UMass Lowell,America East Conference,D1,Midfielder,0
+fh_8777f5a705d1,Holly,Beckinsale,UMass Lowell,America East Conference,D1,Midfielder,0
+fh_a204005ba155,Veerle,Mous,UMass Lowell,America East Conference,D1,Goalkeeper,1
+fh_1d21f48626ff,Megan,MacMiller,UMass Lowell,America East Conference,D1,Goalkeeper,0
+fh_b77e95f1b85d,Marsha,Ariesen,Temple,Big East Conference,D1,Midfielder,1
+fh_369baafabb0a,Kathryn,Gauvin,Temple,Big East Conference,D1,Forward,1
+fh_94cf3729fcf8,Amanda,Martin,Temple,Big East Conference,D1,Forward,0
+fh_a79d064c37f0,Mallory,Buzydlowski,Temple,Big East Conference,D1,Midfielder,0
+fh_b25a8cca0fc6,Lonneke,Kerkhof,Temple,Big East Conference,D1,Defender,1
+fh_20f370501676,Marissa,Cagliola,Temple,Big East Conference,D1,Forward,0
+fh_9d3d8814dc28,Agustina,Tucceri,Temple,Big East Conference,D1,Midfielder,1
+fh_9dc95b3f378f,Minke,Stoker,Temple,Big East Conference,D1,Defender,1
+fh_22c135fbaff9,Isabella,Ospitale,Temple,Big East Conference,D1,Goalkeeper,0
+fh_efac39354500,Bella,Dell'Oso,Temple,Big East Conference,D1,Forward,0
+fh_b0bb7a3b0d8e,Winslow,DiPeso,Temple,Big East Conference,D1,Midfielder,0
+fh_a0fc98a1e703,Mathéa,Lassalle,Temple,Big East Conference,D1,Forward,1
+fh_a38c230ad0e7,Mara,Lenting,Temple,Big East Conference,D1,Midfielder,1
+fh_368a8de62efe,Reagan,Stauts,Temple,Big East Conference,D1,Defender,0
+fh_a9ba265ced44,Isabella,Pisano,Temple,Big East Conference,D1,Midfielder,0
+fh_c4847e80aee2,Whitney,Walker,Temple,Big East Conference,D1,Forward,0
+fh_72e4072c5b66,Madison,Logan,Temple,Big East Conference,D1,Forward,0
+fh_f937466d778b,Riley,Gallagher,Temple,Big East Conference,D1,Midfielder,0
+fh_f8c581fee7fb,Alex,Lepore,Temple,Big East Conference,D1,Goalkeeper,1
+fh_c60323788198,Sarah,Hondru,Queens (NC),Independent,D1,Midfielder,0
+fh_78dd288e1940,Liv,Rainwater,Queens (NC),Independent,D1,Midfielder,1
+fh_cdddc13c384a,Sarah,Trask,Queens (NC),Independent,D1,Goalkeeper,0
+fh_21401903da8e,Madison,Destefano,Queens (NC),Independent,D1,Goalkeeper,1
+fh_7d33fd15e701,Sabrina,Balent,Queens (NC),Independent,D1,Goalkeeper,0
+fh_6a761e5909bb,Mia,Booth,Bellarmine,Mid-American Conference,D1,Forward,0
+fh_b537f415aa0c,Reilly,Casey,Bellarmine,Mid-American Conference,D1,Defender,1
+fh_a721506a6338,Maria,Bonwell,Bellarmine,Mid-American Conference,D1,Defender,1
+fh_de602098b726,Brooke,Buchanan,Bellarmine,Mid-American Conference,D1,Midfielder,1
+fh_a7fa7c6f33c0,Annie,McCarthy,Bellarmine,Mid-American Conference,D1,Forward,1
+fh_5cc503571163,Dominique,Hudson,Bellarmine,Mid-American Conference,D1,Defender,1
+fh_f66bf3eecfde,Eve,Gladys,Bellarmine,Mid-American Conference,D1,Forward,0
+fh_b755b6dfa8e0,Mira,Alcorn,Bellarmine,Mid-American Conference,D1,Midfielder,0
+fh_8e938e70e4a8,Chloe,James,Bellarmine,Mid-American Conference,D1,Defender,0
+fh_606a834fa3ff,Amber,Lacy,Bellarmine,Mid-American Conference,D1,Midfielder,0
+fh_f8944c67eaf5,Luna,Tuncay,Bellarmine,Mid-American Conference,D1,Midfielder,1
+fh_05b081678a6c,Cami,Paris,Bellarmine,Mid-American Conference,D1,Midfielder,1
+fh_a7c2bc124a3f,Annie,Malloy,Bellarmine,Mid-American Conference,D1,Defender,0
+fh_96a78485c396,Skylar,Sokal,Bellarmine,Mid-American Conference,D1,Defender,0
+fh_38d06e42da73,Ella,Bonnell,Bellarmine,Mid-American Conference,D1,Midfielder,1
+fh_9608f8a4f641,Megan,Clauser,Bellarmine,Mid-American Conference,D1,Goalkeeper,0
+fh_aa3bb3f14c1d,Kailey,Workman,Bellarmine,Mid-American Conference,D1,Goalkeeper,1
+fh_8f92706815bf,Sarah,Ellis,Richmond,Atlantic 10 Conference,D1,Midfielder,0
+fh_fb8b5336d3a7,Jess,McMeeking,Richmond,Atlantic 10 Conference,D1,Midfielder,1
+fh_b851307e1cf5,Camila,Daud,Richmond,Atlantic 10 Conference,D1,Midfielder,0
+fh_fc95c264f436,Lainey,Nichols,Richmond,Atlantic 10 Conference,D1,Midfielder,1
+fh_30156ff153f6,Charly,Faherty,Richmond,Atlantic 10 Conference,D1,Midfielder,1
+fh_572d9d4b0a7e,Freya,MacKay,Richmond,Atlantic 10 Conference,D1,Defender,0
+fh_d7fe3a1c6f9c,Remy,Phan,Richmond,Atlantic 10 Conference,D1,Forward,0
+fh_c9146fdfe808,Alexa,Derr,Richmond,Atlantic 10 Conference,D1,Midfielder,1
+fh_313abf357e56,Grace,Wiggins,Richmond,Atlantic 10 Conference,D1,Midfielder,1
+fh_0839d26907e1,Lillian,Buckwalter,Richmond,Atlantic 10 Conference,D1,Defender,1
+fh_bf0da59af5cb,Valen,Luna Paratore,Richmond,Atlantic 10 Conference,D1,Forward,1
+fh_7714adf34359,Thea,Conomikes,Richmond,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_3d500043ebf6,Amanda,Cimillo,Richmond,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_224f37006903,Erika,Culp,Saint Joseph's,Atlantic 10 Conference,D1,Forward,0
+fh_8e9bb5334943,Tristan,Groff,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_1aa1cee49561,Laine,Delmotte,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_aed871226cd5,Dani,Murphy,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_bfe7fa3931d1,Cat,Arentz,Saint Joseph's,Atlantic 10 Conference,D1,Forward,0
+fh_8f5f047aaa89,Nat,Barnicoat,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_63f17f1c66ff,Lily,DeWan,Saint Joseph's,Atlantic 10 Conference,D1,Forward,0
+fh_5f192a9b1b19,Caroline,Brickley,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_62ab92a660eb,Alison,Buffington,Saint Joseph's,Atlantic 10 Conference,D1,Forward,0
+fh_6e3101945571,Emily,Tammaro,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_037d4df5c9d0,Talya,Harvey,Saint Joseph's,Atlantic 10 Conference,D1,Midfielder,0
+fh_a46a1922f63d,Paige,Kieft,Saint Joseph's,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_6c0c477ec585,Carly,Hynd,Saint Joseph's,Atlantic 10 Conference,D1,Forward,0
+fh_df00d6e787b5,Marith,Bijkerk,Saint Joseph's,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_de0a5f8d036e,Eliza,Agan,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_611e0afcdf6c,Elyse,Unger,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_5371112dd357,Ellie,Johnson,Davidson,Atlantic 10 Conference,D1,Forward,0
+fh_751381f0e3d7,Madi,Sullivan,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_2153b4ae71d7,Sib,Naaktgeboren,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_8cf0dea6edb4,Eva,van der Kooi,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_b23751da9fe2,Celie,Constantine,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_a8c9f59a44d0,Emelia,Little,Davidson,Atlantic 10 Conference,D1,Forward,1
+fh_ee0171c7bb18,Emily,Najarian,Davidson,Atlantic 10 Conference,D1,Forward,0
+fh_fb1f909f5015,Anna,Daly,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_b51d2b92fd67,Hannah,Merritt,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_b4573abb05f8,Liv,Goeke,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_62c502f7c665,Erin,Walsh,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_202d24dece05,Sarah,Grace Clifton,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_28b6e519fb9d,Lourdes,Wolf,Davidson,Atlantic 10 Conference,D1,Forward,1
+fh_383dc2d7d0a1,Emma,Stevens,Davidson,Atlantic 10 Conference,D1,Midfielder,0
+fh_bdaf8bc92782,Emma,Datch,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_c78a95fb2be1,Matilda,Collins,Davidson,Atlantic 10 Conference,D1,Midfielder,1
+fh_d25607a79543,Eleanor,Larsen,Davidson,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_b22be700e774,Avery,Foster,Davidson,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_35051f038d0e,Abby,Boggs,La Salle,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_6104c4af1281,Roos,Pasveer,La Salle,Atlantic 10 Conference,D1,Forward,1
+fh_22a43ee3b67e,Tannah,Duncan,La Salle,Atlantic 10 Conference,D1,Midfielder,0
+fh_344e57c19e34,Victoria,Mirabelli,La Salle,Atlantic 10 Conference,D1,Defender,0
+fh_e9467316e73a,Gabrielle,LaCroix,La Salle,Atlantic 10 Conference,D1,Midfielder,1
+fh_d7748328a0c8,Sofia,Enriquez,La Salle,Atlantic 10 Conference,D1,Forward,0
+fh_758d961191b9,Carlye,Bryant,La Salle,Atlantic 10 Conference,D1,Forward,0
+fh_fd82f7e27a8b,Annabel,Leussink,La Salle,Atlantic 10 Conference,D1,Midfielder,1
+fh_8dd27817dd02,Coco,Pelz,La Salle,Atlantic 10 Conference,D1,Defender,0
+fh_036ff0280f10,Natalie,Forman,La Salle,Atlantic 10 Conference,D1,Defender,1
+fh_14cf521e46e5,Janne,Zillessen,La Salle,Atlantic 10 Conference,D1,Defender,1
+fh_103af3fc4244,Matilda,Diedrichsen,La Salle,Atlantic 10 Conference,D1,Defender,1
+fh_1217860e1cd9,Darian,DeLeo,La Salle,Atlantic 10 Conference,D1,Forward,1
+fh_968efd0b6f9b,Jeanne,Legast,La Salle,Atlantic 10 Conference,D1,Forward,0
+fh_0ac94b726b0f,Zarah,Synnestvedt,La Salle,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_f5c1538f6090,Leah,DiRenzo,La Salle,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_c205dfe51271,Ashley,Jones,Saint Louis,Atlantic 10 Conference,D1,Midfielder,1
+fh_08f68ec5064d,Olivia,Smith,Saint Louis,Atlantic 10 Conference,D1,Midfielder,1
+fh_a5627fb5bbec,Ella,Kappesser,Saint Louis,Atlantic 10 Conference,D1,Forward,0
+fh_0525340196d6,Ella,Etherington,Saint Louis,Atlantic 10 Conference,D1,Midfielder,1
+fh_d22135dd2f3c,Abby,Schalow,Saint Louis,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_a14f9acdf619,Brynn,Newborn,Saint Louis,Atlantic 10 Conference,D1,Forward,1
+fh_d6d5d3060229,Shaya,Dry,Saint Louis,Atlantic 10 Conference,D1,Forward,1
+fh_b68db69de540,Sierra,Larson,Saint Louis,Atlantic 10 Conference,D1,Forward,0
+fh_7e3bdb293f72,Hazel,Merry,Saint Louis,Atlantic 10 Conference,D1,Defender,1
+fh_d03b0af4ef71,Ava,Calma,Saint Louis,Atlantic 10 Conference,D1,Midfielder,0
+fh_a558c983a773,Kerri,O'Donnell,Saint Louis,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_8a20d8489a69,Claire,Bieber,VCU,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_e840b694ae72,Lynnsi,Joyce,VCU,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_f8c27376cd88,Emma,Clements,VCU,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_5b464c5a9eb2,Natalie,McKenna,UConn,Big East Conference,D1,Goalkeeper,1
+fh_a65b4acaaaaa,Olivia,McKenna,UConn,Big East Conference,D1,Midfielder,1
+fh_262b747ae01d,Julia,Bressler,UConn,Big East Conference,D1,Forward,1
+fh_aded216ff61d,Sol,Simone,UConn,Big East Conference,D1,Midfielder,1
+fh_1e5ac5e23013,Olivia,Donahue,UConn,Big East Conference,D1,Midfielder,0
+fh_262a0393d217,Juana,Garcia,UConn,Big East Conference,D1,Forward,1
+fh_e4b2506f428b,Jasmijn,Damman,UConn,Big East Conference,D1,Midfielder,1
+fh_66f344c4fc42,Violeta,Francese,UConn,Big East Conference,D1,Forward,1
+fh_12da313293bd,Ava,Borkowski,Villanova,Big East Conference,D1,Forward,1
+fh_87f82980f9ca,Jane,Bresnahan,Villanova,Big East Conference,D1,Midfielder,1
+fh_dea930134005,Ashton,Odiorne,Villanova,Big East Conference,D1,Defender,1
+fh_427ece45b07e,Mia,Albano,Villanova,Big East Conference,D1,Forward,0
+fh_e3935216e038,Maeve,Boston,Villanova,Big East Conference,D1,Midfielder,1
+fh_0da4e187ecbf,Addie,Froehlich,Villanova,Big East Conference,D1,Defender,1
+fh_9b880db26678,Esmee,de Lange,Villanova,Big East Conference,D1,Midfielder,0
+fh_6c8d1893d8a6,Aimee,Largoza,Villanova,Big East Conference,D1,Forward,0
+fh_205de482ce68,Evangeline,Minnella,Villanova,Big East Conference,D1,Midfielder,1
+fh_2e0be36017d4,Avery,Ritt,Villanova,Big East Conference,D1,Midfielder,0
+fh_ccc2b4ccbdb3,Anna,Shirley,Villanova,Big East Conference,D1,Midfielder,0
+fh_8cc8e4d869b9,Molly,Zimmerman,Villanova,Big East Conference,D1,Defender,1
+fh_ce6cc4483496,Eva,Van Der Goes,Villanova,Big East Conference,D1,Midfielder,0
+fh_d332db488a97,Eileen,Mazzaro,Villanova,Big East Conference,D1,Forward,0
+fh_a32dd725f594,Gemma,Lysaght,Villanova,Big East Conference,D1,Defender,1
+fh_a90d4fbec0c2,Barrett,Trigg,Villanova,Big East Conference,D1,Forward,1
+fh_4b6528a29e1b,Cate,Voegele,Villanova,Big East Conference,D1,Defender,0
+fh_98c9e4fc50d5,Erin,Mitchell,Villanova,Big East Conference,D1,Midfielder,1
+fh_63cf56881741,Colleen,Finnan,Villanova,Big East Conference,D1,Forward,1
+fh_1523015d2872,Maddi,Sears,Villanova,Big East Conference,D1,Goalkeeper,0
+fh_b9ca79381495,Carey,Werley,Villanova,Big East Conference,D1,Defender,0
+fh_458a4ffab51b,Lexi,Burger,Georgetown,Big East Conference,D1,Forward,0
+fh_60150e3558cb,Katherine,Malloy,Georgetown,Big East Conference,D1,Forward,0
+fh_610042c8a4b5,Nina,Mayro,Georgetown,Big East Conference,D1,Forward,0
+fh_668224ff3167,Colleen,Maloney,Georgetown,Big East Conference,D1,Midfielder,0
+fh_b1b701830257,Riley,Fitzgerald,Georgetown,Big East Conference,D1,Forward,0
+fh_fd1413793d4d,Elizabeth,Rossotti,Georgetown,Big East Conference,D1,Forward,0
+fh_6169710114e0,Kelly,O'Connor,Georgetown,Big East Conference,D1,Midfielder,0
+fh_55f843a49559,Caroline,Suko,Georgetown,Big East Conference,D1,Midfielder,0
+fh_fe6d0d429d2c,Lily,Jamison,Georgetown,Big East Conference,D1,Midfielder,0
+fh_8496e9a07680,Izzy,Lee,Georgetown,Big East Conference,D1,Midfielder,0
+fh_1da6894d10dc,Ellie,Johnson,Georgetown,Big East Conference,D1,Forward,0
+fh_fa6d9117856a,Alex,Duff,Georgetown,Big East Conference,D1,Goalkeeper,0
+fh_919a600b5585,Ella,Fahey,Georgetown,Big East Conference,D1,Goalkeeper,0
+fh_cfce6b8e1ed5,Zoe,Onken,Providence,Big East Conference,D1,Goalkeeper,0
+fh_e0fe4f97b1fe,Adrianna,Williams,Providence,Big East Conference,D1,Defender,0
+fh_328b848109eb,Lily,Procaccianti,Providence,Big East Conference,D1,Forward,1
+fh_4812a9578329,Ari,Ftorek,Providence,Big East Conference,D1,Forward,1
+fh_f29471c9657a,Florencia,Talarico,Providence,Big East Conference,D1,Midfielder,1
+fh_d5d82489dbd0,Macie,Pennisi,Providence,Big East Conference,D1,Midfielder,1
+fh_f0760b0cb4c5,Carly,van Benten,Providence,Big East Conference,D1,Forward,1
+fh_bc546d88f16f,Bo,Martina,Providence,Big East Conference,D1,Midfielder,1
+fh_5c4509cc8e9f,Piper,Cline,Providence,Big East Conference,D1,Forward,0
+fh_09a60af1a80c,Molly,DiGiulio,Providence,Big East Conference,D1,Forward,0
+fh_fb067288232d,Martu,Torre Festa,Providence,Big East Conference,D1,Midfielder,1
+fh_ac034e02ed04,Johanna,Mahner,Providence,Big East Conference,D1,Midfielder,1
+fh_2bcc1a6f71ab,Charlotte,Lorden,Providence,Big East Conference,D1,Midfielder,1
+fh_416b5db3c109,Ava,Porter,Providence,Big East Conference,D1,Goalkeeper,1
+fh_46fdf0d8ec1b,Maria,Papas,Longwood,Mid-American Conference,D1,Midfielder,1
+fh_8bbcc4b1486e,Channy,Johnson,Longwood,Mid-American Conference,D1,Forward,1
+fh_b19d6aa4422f,Zoe,Tierney,Longwood,Mid-American Conference,D1,Midfielder,1
+fh_43472b1fdc1a,Brenna,Kadjeski,Longwood,Mid-American Conference,D1,Forward,0
+fh_bd777f207741,Jordan,White,Longwood,Mid-American Conference,D1,Midfielder,0
+fh_2ff817a16cf9,Anna-Lina,Schroder,Longwood,Mid-American Conference,D1,Defender,1
+fh_24e9ce5bbfe6,Jane,Ramsay,Longwood,Mid-American Conference,D1,Forward,1
+fh_d47dc8d83031,Caitlin,Carraway,Longwood,Mid-American Conference,D1,Defender,1
+fh_e924e7ad8b5d,Meghan,Hyatt,Longwood,Mid-American Conference,D1,Defender,1
+fh_b1cf926300b1,Emmie,Pisterman,Longwood,Mid-American Conference,D1,Midfielder,0
+fh_1ca7055f4696,Sophie,Mooldijk,Longwood,Mid-American Conference,D1,Goalkeeper,1
+fh_df7d11af5c4e,Fayth,Julius,Longwood,Mid-American Conference,D1,Goalkeeper,0
+fh_f7d4808b3ba4,Caylie,McMahon,Michigan,Big Ten Conference,D1,Goalkeeper,0
+fh_98994560cbb7,Emmy,Tran,Michigan,Big Ten Conference,D1,Midfielder,1
+fh_ebb52e8ab321,Abby,Burnett,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_98a39ae0a4a0,Grace,Hunter,Michigan,Big Ten Conference,D1,Forward,0
+fh_aad22415f9ba,Lexi,Patterson,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_3d56b44b716d,Kelsey,Reviello,Michigan,Big Ten Conference,D1,Midfielder,1
+fh_03315614b071,Esmée,de Willigen,Michigan,Big Ten Conference,D1,Forward,0
+fh_bc3c8d5ed2cf,Payton,Maloney,Michigan,Big Ten Conference,D1,Forward,0
+fh_6a21d20d5386,Dru,Moffett,Michigan,Big Ten Conference,D1,Forward,0
+fh_fe837cd98af7,Natalie,Millman,Michigan,Big Ten Conference,D1,Forward,0
+fh_9a56ed52b12d,Aurora,Gery,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_161ba7908c2a,Hala,Silverstein,Michigan,Big Ten Conference,D1,Goalkeeper,1
+fh_fa48fdc7e4d9,Claire,Taylor,Michigan,Big Ten Conference,D1,Midfielder,1
+fh_0c38f6b396b6,Cami,Wiseman,Michigan,Big Ten Conference,D1,Forward,0
+fh_e2f298ef2176,Zoë,Bormet,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_ab2b964544e1,Juliette,Manzur,Michigan,Big Ten Conference,D1,Forward,0
+fh_f0de7f5863ff,Natalie,Machiran,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_2eb909d09a58,Manouk,Saal,Michigan,Big Ten Conference,D1,Midfielder,0
+fh_f8543772c607,Maddie,Stevens,Ohio St.,Big Ten Conference,D1,Goalkeeper,1
+fh_aae6a974415f,Mary,Davis,Ohio St.,Big Ten Conference,D1,Midfielder,0
+fh_d799e6066fb8,Zella,Bailey,Ohio St.,Big Ten Conference,D1,Midfielder,1
+fh_69c65e7f6ae1,Raleigh,Kerst,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_6ba3a7e3e410,Loryn,Jordon,Ohio St.,Big Ten Conference,D1,Forward,1
+fh_6003886d29dd,Makenna,Webster,Ohio St.,Big Ten Conference,D1,Forward,1
+fh_5e57133aed3c,Carmela,Maro,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_9ab890056150,Olivia,Wallace,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_e8350895ea98,Lindsey,Roberts,Ohio St.,Big Ten Conference,D1,Forward,1
+fh_cc316b3919de,MaKayla,Carahaly,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_fa5b5a474d7f,Riley,Hudson,Ohio St.,Big Ten Conference,D1,Midfielder,1
+fh_22360a62a3cf,Philippa,Schipper,Ohio St.,Big Ten Conference,D1,Defender,1
+fh_c8ad0b57914b,Victoria,Kutz,Ohio St.,Big Ten Conference,D1,Defender,0
+fh_c2e66a6bfe3d,Reagan,Eickhoff,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_49e814a64483,Lucy,Curtis,Ohio St.,Big Ten Conference,D1,Goalkeeper,0
+fh_457d567208cf,Cam,Standish,Ohio St.,Big Ten Conference,D1,Midfielder,1
+fh_f5c35771c030,Anne,Marie Krebs,Ohio St.,Big Ten Conference,D1,Midfielder,1
+fh_68452393e44b,Sienna,Golden,Ohio St.,Big Ten Conference,D1,Forward,0
+fh_ccf73124f823,Katie,Fichtner,Ohio St.,Big Ten Conference,D1,Defender,1
+fh_9a9ac53ff2fb,Madeline,Bogle,Ohio St.,Big Ten Conference,D1,Defender,0
+fh_43f8db6a31d4,Alyssa,Klebasko,Maryland,Big Ten Conference,D1,Goalkeeper,1
+fh_e0fe75e9ab12,Maya,Everett,Maryland,Big Ten Conference,D1,Midfielder,0
+fh_afe47edc6ca1,Brinkley,Eyre,Maryland,Big Ten Conference,D1,Midfielder,0
+fh_64c671622864,Maci,Bradford,Maryland,Big Ten Conference,D1,Forward,1
+fh_4ff3fecae80f,Ella,Gaitan,Maryland,Big Ten Conference,D1,Forward,0
+fh_6cbbc601873b,Maia,Adamson,Maryland,Big Ten Conference,D1,Midfielder,1
+fh_c6acb3941887,Ava,Trexler,Maryland,Big Ten Conference,D1,Defender,0
+fh_467e49b3b45d,Ericka,Morris-Adams,Maryland,Big Ten Conference,D1,Defender,1
+fh_ad5fceef2d3e,Annemijn,Klijnhout,Maryland,Big Ten Conference,D1,Midfielder,1
+fh_44838b119953,Kristina,Johnson,Maryland,Big Ten Conference,D1,Forward,0
+fh_af6cba35cb98,Josie,Hollamon,Maryland,Big Ten Conference,D1,Defender,1
+fh_73935f8c7d8d,Jordyn,Hollamon,Maryland,Big Ten Conference,D1,Forward,1
+fh_df1367314b44,AJ,Eyre,Maryland,Big Ten Conference,D1,Midfielder,0
+fh_2a7c7109bf55,Callie,Rogers,Maryland,Big Ten Conference,D1,Midfielder,1
+fh_382a3075493a,Leah,Horwitz,Maryland,Big Ten Conference,D1,Forward,0
+fh_37e4237067fc,Faith,Everett,Maryland,Big Ten Conference,D1,Forward,0
+fh_c79e06e9141e,Feliz,Kuhne,Maryland,Big Ten Conference,D1,Midfielder,1
+fh_783653642acb,Djuna,Eikelboom,Maryland,Big Ten Conference,D1,Midfielder,0
+fh_485eb530384e,Fleur,Knopert,Maryland,Big Ten Conference,D1,Defender,1
+fh_d9d2a056332b,Ellie,Goldstein,Maryland,Big Ten Conference,D1,Forward,0
+fh_5f8f0eb263c0,Ella,Fehr,Maryland,Big Ten Conference,D1,Midfielder,1
+fh_02abfbc29333,Erin,Callahan,Maryland,Big Ten Conference,D1,Defender,1
+fh_5acfdbd984f5,Ryleigh,Osborne,Maryland,Big Ten Conference,D1,Goalkeeper,0
+fh_52ef431372ee,Ashley,Herbert,Michigan St.,Big Ten Conference,D1,Goalkeeper,0
+fh_1f8b808063de,Lyra,Gavino,Michigan St.,Big Ten Conference,D1,Goalkeeper,1
+fh_464cec0a1c97,Bianca,Pizano,Michigan St.,Big Ten Conference,D1,Forward,1
+fh_4e6aea9d300a,Katelyn,Dulin,Michigan St.,Big Ten Conference,D1,Midfielder,1
+fh_8f395e14228c,Mora,Cavazza,Michigan St.,Big Ten Conference,D1,Midfielder,0
+fh_8706df6b5d83,Maddie,Lawlor,Michigan St.,Big Ten Conference,D1,Midfielder,1
+fh_33378276c23c,Ella,McKernan,Michigan St.,Big Ten Conference,D1,Forward,0
+fh_1b7c01b140cf,Grace,Grabowski,Michigan St.,Big Ten Conference,D1,Midfielder,0
+fh_2fda90ffbf85,Brynn,Shaffer,Michigan St.,Big Ten Conference,D1,Forward,0
+fh_2b7830bd79a8,Lilian,Knorr,Michigan St.,Big Ten Conference,D1,Midfielder,1
+fh_1249955a83b3,Sarah,Connolly,Michigan St.,Big Ten Conference,D1,Midfielder,0
+fh_18aad9163432,Carmen,Maudlin,Michigan St.,Big Ten Conference,D1,Midfielder,1
+fh_b878072b76e7,Caroline,Horace,Michigan St.,Big Ten Conference,D1,Forward,1
+fh_ea5686fc468e,Tatum,Johnson,Michigan St.,Big Ten Conference,D1,Forward,0
+fh_4f6bb38ce405,Ellie,Kendall,Michigan St.,Big Ten Conference,D1,Midfielder,0
+fh_8b87b670a0e0,Ella,Tambroni,Michigan St.,Big Ten Conference,D1,Midfielder,0
+fh_9d3feec9e182,Gracie,Burns,Michigan St.,Big Ten Conference,D1,Forward,1
+fh_028b845bf706,Kate,Longo,Indiana,Big Ten Conference,D1,Defender,0
+fh_4b0739836431,Lily,Freeman,Indiana,Big Ten Conference,D1,Defender,1
+fh_68bd564ce860,Keke,Sluiter,Indiana,Big Ten Conference,D1,Midfielder,0
+fh_8e145d927ea5,Georgia,Rottinghaus,Indiana,Big Ten Conference,D1,Midfielder,0
+fh_e91f9a550ed6,Kylie,Dawson,Indiana,Big Ten Conference,D1,Defender,0
+fh_25de52758ec1,Ava,Winner,Indiana,Big Ten Conference,D1,Forward,0
+fh_0cd7e4f977e4,Morgan,Qualls,Indiana,Big Ten Conference,D1,Defender,0
+fh_c1c0947bb55a,Elen,Nicholls,Indiana,Big Ten Conference,D1,Defender,1
+fh_60cea4244c7b,Mijntje,Hagen,Indiana,Big Ten Conference,D1,Forward,1
+fh_8661d1e08784,Celia,Arroyo Cabezudo,Indiana,Big Ten Conference,D1,Forward,0
+fh_79d66e18db69,Emma,Thompson,Indiana,Big Ten Conference,D1,Defender,1
+fh_2cc347416ca4,Sadie,Canelli,Indiana,Big Ten Conference,D1,Goalkeeper,1
+fh_550639b5a2eb,Cecilia,Maixner,Indiana,Big Ten Conference,D1,Defender,0
+fh_ddf483bb231f,Sydney,Meltzer,Indiana,Big Ten Conference,D1,Midfielder,0
+fh_a1201b9a7290,Inés,Garcia Prado,Indiana,Big Ten Conference,D1,Midfielder,1
+fh_5cd076593096,Kai,Killian,Indiana,Big Ten Conference,D1,Goalkeeper,1
+fh_cbfaa1a8d670,Olivia,de Zwaan,Rutgers,Big Ten Conference,D1,Forward,1
+fh_75f103d94cda,Dani,Gindville,Rutgers,Big Ten Conference,D1,Forward,0
+fh_38abc0914796,Júlia,Viñas Nieto,Rutgers,Big Ten Conference,D1,Forward,0
+fh_e914030bc8dc,Sophie,Kuiper,Rutgers,Big Ten Conference,D1,Forward,1
+fh_bf9517fcbe2a,Caroline,DeKenipp,Rutgers,Big Ten Conference,D1,Forward,0
+fh_2a5e8a4a6b92,Anna,Cogdell,Rutgers,Big Ten Conference,D1,Midfielder,1
+fh_0db4564d4790,Maddie,Kidd,Rutgers,Big Ten Conference,D1,Forward,0
+fh_989a1e76b7fc,Lyla,Rehill,Rutgers,Big Ten Conference,D1,Midfielder,0
+fh_504571c574d4,Ashley,Arnold,Rutgers,Big Ten Conference,D1,Midfielder,1
+fh_fed2fb0351a1,Olivia,Fraticelli,Rutgers,Big Ten Conference,D1,Forward,1
+fh_6423f1d03936,Vicky,Jure,Rutgers,Big Ten Conference,D1,Midfielder,1
+fh_90dae123a9fd,Erica,Babitts,Rutgers,Big Ten Conference,D1,Goalkeeper,0
+fh_a593878789c7,Molly,Main,UC Davis,Independent,D1,Forward,0
+fh_238b25422237,Sutton,Van Dyk,UC Davis,Independent,D1,Midfielder,1
+fh_e60ea1d10cd6,Claire,Anderson,UC Davis,Independent,D1,Midfielder,0
+fh_a7289ba367ff,Ella,Franken,UC Davis,Independent,D1,Midfielder,1
+fh_6cc0fdf873f8,Morgan,Caldera,UC Davis,Independent,D1,Midfielder,1
+fh_5ad15eb1d0e7,Emma,Wood,UC Davis,Independent,D1,Defender,0
+fh_69f20cdf7558,Beth,Munro-Morris,UC Davis,Independent,D1,Midfielder,1
+fh_5abbc477af66,Hayden,Ma,UC Davis,Independent,D1,Defender,1
+fh_464e5e949b6c,Katie,Kim,UC Davis,Independent,D1,Forward,1
+fh_60b738edbfb5,Emma,Robbins,UC Davis,Independent,D1,Defender,0
+fh_34fcddfd78da,Oona,Buckley,UC Davis,Independent,D1,Midfielder,1
+fh_0fce89a011ca,Larissa,Roldan,UC Davis,Independent,D1,Midfielder,0
+fh_9031b2dc9ebe,Elle,Louise Kocmond,UC Davis,Independent,D1,Midfielder,0
+fh_dd2be93f65af,Emilie,Lee,UC Davis,Independent,D1,Midfielder,0
+fh_3d9174d448c0,Jamie,Dempsey,UC Davis,Independent,D1,Defender,0
+fh_098584c5fa80,MK,Lutz,UC Davis,Independent,D1,Forward,0
+fh_1be0f10a2a1e,Clare,Torres,UC Davis,Independent,D1,Forward,0
+fh_0c5cceb5519f,Karly,Redman,UC Davis,Independent,D1,Forward,1
+fh_befb958ac232,Chloë,Heal,UC Davis,Independent,D1,Goalkeeper,0
+fh_38c187c2e600,Addy,Collingwood,UC Davis,Independent,D1,Goalkeeper,1
+fh_84624248956e,Maya,Williams,Drexel,Coastal Athletic Association,D1,Forward,0
+fh_e5f4aaf4a32f,Valentine,Van Hellemont,Drexel,Coastal Athletic Association,D1,Midfielder,1
+fh_5920e33f68d1,Paige,Hoyer,Drexel,Coastal Athletic Association,D1,Midfielder,0
+fh_d2f8859cec64,Florienne,Bosdijk,Drexel,Coastal Athletic Association,D1,Midfielder,1
+fh_4301abf87812,Phoebe,Thielmann,Drexel,Coastal Athletic Association,D1,Midfielder,0
+fh_7078a3cf9761,Lauren,Kushma,Drexel,Coastal Athletic Association,D1,Forward,0
+fh_04221e3a38c7,Izzy,Hendricks,Drexel,Coastal Athletic Association,D1,Defender,0
+fh_0c6a9ce3c4e3,Fleur,Hamers,Drexel,Coastal Athletic Association,D1,Midfielder,1
+fh_99c8e1aa2e15,Marti,Sanabria,Drexel,Coastal Athletic Association,D1,Midfielder,1
+fh_6e7e5651c8a8,Natali,Foster,Drexel,Coastal Athletic Association,D1,Defender,1
+fh_ee231da2b868,Phebe,Herlocher,Drexel,Coastal Athletic Association,D1,Defender,0
+fh_2eba1e712aa0,Nicole,Enslin,Drexel,Coastal Athletic Association,D1,Defender,1
+fh_6bbd133d4079,Morgan,Herceg,Drexel,Coastal Athletic Association,D1,Midfielder,0
+fh_55d2df390bb3,Mikayla,Appel,Drexel,Coastal Athletic Association,D1,Forward,0
+fh_f87712080fe2,Kylah,Kelly,Drexel,Coastal Athletic Association,D1,Defender,0
+fh_cad8c4553570,Anna,Castaldo,Drexel,Coastal Athletic Association,D1,Forward,1
+fh_83e761aeb03c,Pili,Lemoine,Drexel,Coastal Athletic Association,D1,Forward,1
+fh_b7e7aad60053,Anna,Getty,Drexel,Coastal Athletic Association,D1,Defender,1
+fh_26717abe968f,Lily,Haag,Drexel,Coastal Athletic Association,D1,Forward,0
+fh_3d32809ad3a6,Sage,O'Connor,Drexel,Coastal Athletic Association,D1,Defender,0
+fh_46f993dcea66,Halle,Geiger,Drexel,Coastal Athletic Association,D1,Goalkeeper,1
+fh_648659135628,Alana,Poole,Drexel,Coastal Athletic Association,D1,Goalkeeper,0
+fh_fa779599119f,Charlie,Bowman,Monmouth,Coastal Athletic Association,D1,Goalkeeper,1
+fh_2d82ec3f8b6c,Audrey,Mullen,Monmouth,Coastal Athletic Association,D1,Defender,0
+fh_08c6a66a657b,Luisa,Schlueter,Monmouth,Coastal Athletic Association,D1,Defender,1
+fh_fb86f53ad7e6,Abigail,Travers,Monmouth,Coastal Athletic Association,D1,Midfielder,0
+fh_68ec580d9005,Florence,van Doorn,Monmouth,Coastal Athletic Association,D1,Defender,1
+fh_a13eab62af73,Milla,Frye,Monmouth,Coastal Athletic Association,D1,Midfielder,1
+fh_43ea04baf988,Keely,Bowers,Monmouth,Coastal Athletic Association,D1,Midfielder,0
+fh_3f8a4f3f7cad,Eulalie,Brouwers,Monmouth,Coastal Athletic Association,D1,Defender,1
+fh_7266264c0fcf,Anna,Moors,Monmouth,Coastal Athletic Association,D1,Defender,0
+fh_001f9e94a4ba,Katy,Corcoran,Monmouth,Coastal Athletic Association,D1,Defender,0
+fh_bd3311fc1114,Maia,McCourt,Monmouth,Coastal Athletic Association,D1,Midfielder,1
+fh_6eb7fee5d3f9,Emily,Singer,Monmouth,Coastal Athletic Association,D1,Forward,0
+fh_75a415b80b53,Ava,Zerfass,Monmouth,Coastal Athletic Association,D1,Forward,1
+fh_84122190d306,Stella,Goddard-Despot,Monmouth,Coastal Athletic Association,D1,Forward,0
+fh_9eaa5bc5b648,Alicia,Vanderlyde,Monmouth,Coastal Athletic Association,D1,Midfielder,1
+fh_9599d085ec59,Hannah,Tromble,Monmouth,Coastal Athletic Association,D1,Midfielder,0
+fh_6452296b0536,Laney,Johns,Monmouth,Coastal Athletic Association,D1,Midfielder,0
+fh_e4db43b6ad20,Claire,Campen,Monmouth,Coastal Athletic Association,D1,Forward,1
+fh_d6344a04a854,Djoeke,van Helsdingen,Monmouth,Coastal Athletic Association,D1,Goalkeeper,0
+fh_80e93c86817a,Ava,McConnell,Towson,Coastal Athletic Association,D1,Midfielder,0
+fh_999169260859,Addy,Smith,Towson,Coastal Athletic Association,D1,Midfielder,0
+fh_d0e0524b56ca,Gianna,Tripodi,Towson,Coastal Athletic Association,D1,Midfielder,0
+fh_498572b25ab3,Bailey,Masten,Towson,Coastal Athletic Association,D1,Midfielder,1
+fh_0e4a1465b657,Lexi,Hirtzel,Towson,Coastal Athletic Association,D1,Midfielder,0
+fh_76adcd414549,Alaina,Lomonaco,Towson,Coastal Athletic Association,D1,Forward,0
+fh_6b18d876ef1a,Anouk,Westerink,Towson,Coastal Athletic Association,D1,Midfielder,1
+fh_3df9b179aee2,Dakotah,Trader,Towson,Coastal Athletic Association,D1,Forward,1
+fh_7a55cae1178a,Arden,Hunteman,Towson,Coastal Athletic Association,D1,Forward,1
+fh_42f1fa155a24,Megan,Popp,Towson,Coastal Athletic Association,D1,Midfielder,1
+fh_b5e89955ce6e,Tessa,Scheenstra,Towson,Coastal Athletic Association,D1,Goalkeeper,1
+fh_43db22a68298,Josie,Mae Gruendel,William & Mary,Coastal Athletic Association,D1,Forward,0
+fh_cdd77974d1d4,Sophie,Ermellini,William & Mary,Coastal Athletic Association,D1,Forward,0
+fh_27f29b3e4136,Bridget,Lawn,William & Mary,Coastal Athletic Association,D1,Defender,0
+fh_7974cee6b3a8,Amelia,Morgan,William & Mary,Coastal Athletic Association,D1,Defender,0
+fh_dfe71213e314,Alora,Chappell,William & Mary,Coastal Athletic Association,D1,Midfielder,0
+fh_f3340976a697,Eme,Schmittel,William & Mary,Coastal Athletic Association,D1,Defender,0
+fh_d7bd49a6513f,Ellen,Ford,William & Mary,Coastal Athletic Association,D1,Midfielder,0
+fh_e3fcab006901,Natasha,Browning,William & Mary,Coastal Athletic Association,D1,Forward,0
+fh_51bb6b9cd5cc,Darcy,Kopsinis,William & Mary,Coastal Athletic Association,D1,Defender,0
+fh_39630ac6f990,Ellie,Taylor,William & Mary,Coastal Athletic Association,D1,Defender,0
+fh_8aff016b3d04,Emme,Schwartz,William & Mary,Coastal Athletic Association,D1,Midfielder,0
+fh_1c35737a2597,Erin,Griffin,William & Mary,Coastal Athletic Association,D1,Midfielder,0
+fh_e942010c465f,Emma,Cari,William & Mary,Coastal Athletic Association,D1,Goalkeeper,0
+fh_340209bc8043,Alexandra,de Jesus,William & Mary,Coastal Athletic Association,D1,Goalkeeper,0
+fh_ff8d7e3e5e03,Teresa,Karoff,Hofstra,Coastal Athletic Association,D1,Defender,1
+fh_d388db257226,Lauren,Lucas,Hofstra,Coastal Athletic Association,D1,Midfielder,0
+fh_b400de7e700b,Kalyn,Fluker,Hofstra,Coastal Athletic Association,D1,Forward,0
+fh_7a3a72ab9c1b,Efremia,Geralis,Hofstra,Coastal Athletic Association,D1,Midfielder,1
+fh_bebcc65bf587,Jaime,Lewis,Hofstra,Coastal Athletic Association,D1,Forward,1
+fh_203ee80b515b,Pilar,Penaloza,Hofstra,Coastal Athletic Association,D1,Forward,1
+fh_4bc391d909d3,Jamie,Mc Millan,Hofstra,Coastal Athletic Association,D1,Defender,1
+fh_0c1eb37a8354,Kesia,Richardson,Hofstra,Coastal Athletic Association,D1,Defender,1
+fh_fc56b83f48c4,Julia,Böcker,Hofstra,Coastal Athletic Association,D1,Forward,0
+fh_d10edb0e9577,Riley,MacIntosh,Hofstra,Coastal Athletic Association,D1,Midfielder,1
+fh_3fd22d0331ed,Camryn,Stewart,Hofstra,Coastal Athletic Association,D1,Midfielder,0
+fh_67bfb84cb9db,Gwenn,van Dijk,Hofstra,Coastal Athletic Association,D1,Midfielder,1
+fh_b54e9851a236,Kristi,Santos,Hofstra,Coastal Athletic Association,D1,Forward,0
+fh_562369ee1044,Caitlin,Lozano,Hofstra,Coastal Athletic Association,D1,Midfielder,1
+fh_228916ea5f4c,Kelly,Levengood,Hofstra,Coastal Athletic Association,D1,Forward,1
+fh_f0b9369d4c1a,Alex,Gordon,Hofstra,Coastal Athletic Association,D1,Defender,0
+fh_ef8aca7a7a9a,Luci,Hollister,Hofstra,Coastal Athletic Association,D1,Goalkeeper,1
+fh_8ff7a76e909b,Tessa,Lambright,Hofstra,Coastal Athletic Association,D1,Goalkeeper,0
+fh_0b0e912b966e,Arabella,Loveridge,Northeastern,Coastal Athletic Association,D1,Goalkeeper,1
+fh_bdba215402da,Ibby,Welldon,Northeastern,Coastal Athletic Association,D1,Goalkeeper,0
+fh_def59a76e733,Emmy,Stubbs,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_abdaa9a6e8aa,Helen,Baldy,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_93d2679af20f,Phoebe,Gough-Cooper,Northeastern,Coastal Athletic Association,D1,Defender,0
+fh_d3694b861649,Juana,Gonzalez-Peyru,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_c22ab904f4d4,Jessica,Garden,Northeastern,Coastal Athletic Association,D1,Midfielder,1
+fh_8fbf7264c9be,Hannah,Simon,Northeastern,Coastal Athletic Association,D1,Midfielder,0
+fh_d993b0324258,Emilia,Adragna,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_3881c0b2141c,Tori,Postler,Northeastern,Coastal Athletic Association,D1,Defender,0
+fh_a2b12e7d4748,Camille,Armaganian,Northeastern,Coastal Athletic Association,D1,Defender,1
+fh_c3fea0d6e23a,Addison,Polakoff,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_479d1125af91,Lucy,Walton,Northeastern,Coastal Athletic Association,D1,Defender,1
+fh_abb6701aade4,Ava,Tello,Northeastern,Coastal Athletic Association,D1,Defender,0
+fh_23dd7d21b119,Julia,Puccio,Northeastern,Coastal Athletic Association,D1,Forward,0
+fh_13ceec848f88,Anna,Miller,Liberty,Big East Conference,D1,Forward,0
+fh_60a412ca3598,Morena,Giacosa,Liberty,Big East Conference,D1,Defender,1
+fh_bf07934d8521,Malena,Magnano,Liberty,Big East Conference,D1,Forward,0
+fh_0cc95b6e9226,Caroline,Richard,Liberty,Big East Conference,D1,Midfielder,0
+fh_37eacddab5dc,Josefina,Tomasi,Liberty,Big East Conference,D1,Forward,1
+fh_ffe1db9b08f8,Mia,Santana,Liberty,Big East Conference,D1,Midfielder,1
+fh_b99f23e194b7,Julieta,Tornati,Liberty,Big East Conference,D1,Defender,1
+fh_13374ad331b2,Zoé,Gaillard,Liberty,Big East Conference,D1,Forward,1
+fh_4f0df1a73b53,Luna,Prieri,Liberty,Big East Conference,D1,Forward,0
+fh_64bb2473e936,Riley,Welsch,Liberty,Big East Conference,D1,Forward,0
+fh_1150d645a53c,Autumn,Albright,Liberty,Big East Conference,D1,Defender,0
+fh_8013a67e0baf,Avery,Pollock,Liberty,Big East Conference,D1,Forward,1
+fh_0f5e5184f289,Tori,Griffiths,Liberty,Big East Conference,D1,Forward,0
+fh_89ccbd1c92b2,Maite,Altamirano,Liberty,Big East Conference,D1,Midfielder,1
+fh_c76fc4cad778,Diane,Saint Martin,Liberty,Big East Conference,D1,Goalkeeper,1
+fh_1f14583ae83f,Dara,Semmartin,Liberty,Big East Conference,D1,Defender,1
+fh_6cd40c536a08,Michaela,Skinner,Liberty,Big East Conference,D1,Goalkeeper,0
+fh_2cbd2b15816f,Emma,Miller,Delaware,Independent,D1,Midfielder,1
+fh_8746e0316320,Rachael,Whitehead,Delaware,Independent,D1,Midfielder,1
+fh_878fea15f50d,Amanda,Rattay,Delaware,Independent,D1,Forward,0
+fh_18832506288c,Tetje,Williamson,Delaware,Independent,D1,Midfielder,0
+fh_722eecf26530,Ella,Cellini,Delaware,Independent,D1,Midfielder,0
+fh_2f0ec7ccb0a8,Brynn,String,Delaware,Independent,D1,Midfielder,0
+fh_4c7b8fe0fd81,Sarah,Rigual,Delaware,Independent,D1,Midfielder,1
+fh_47621df7df13,Kate,Fiest,Delaware,Independent,D1,Midfielder,1
+fh_e562f18825f9,Livia,van't Hek,Delaware,Independent,D1,Forward,0
+fh_59388eac5c0c,Izzy,Rothwell,Delaware,Independent,D1,Forward,0
+fh_33044ad83cc4,Noelle,Sabbagh,Delaware,Independent,D1,Forward,1
+fh_c68b74b19525,Katie,Clarke,Delaware,Independent,D1,Midfielder,1
+fh_70bf24cbb02a,Lainey,Baker,Delaware,Independent,D1,Forward,0
+fh_bc5dd95eb548,Gabby,Prentice,Delaware,Independent,D1,Goalkeeper,0
+fh_638daf5e820d,Kristi,Merashoff,Delaware,Independent,D1,Goalkeeper,1
+fh_b16d532fbbe5,Lydia,Bills,Princeton,Ivy League,D1,Forward,0
+fh_13e27207a7fa,Ottilie,Sykes,Princeton,Ivy League,D1,Defender,1
+fh_9d1a0f31fb06,Hope,Delaney,Princeton,Ivy League,D1,Defender,0
+fh_5d2b3a695f15,Pru,Lindsey,Princeton,Ivy League,D1,Forward,1
+fh_18f6257a9212,Izzy,Morgan,Princeton,Ivy League,D1,Defender,1
+fh_f2b4c4aabd1d,Clem,Houlden,Princeton,Ivy League,D1,Midfielder,1
+fh_88eeac5b5f79,Helena,Große,Princeton,Ivy League,D1,Midfielder,0
+fh_544b3c5c5c22,Caitlin,Thompson,Princeton,Ivy League,D1,Midfielder,1
+fh_b4a460d5387d,Ella,Hampson,Princeton,Ivy League,D1,Defender,0
+fh_3592a7ea1871,Mia,Ramirez,Princeton,Ivy League,D1,Forward,0
+fh_8ce4e0653a9f,Beth,Yeager,Princeton,Ivy League,D1,Midfielder,1
+fh_86c845f82791,Tabby,Vaughan,Princeton,Ivy League,D1,Midfielder,0
+fh_f6f1cd886599,Anna,Faulstich,Princeton,Ivy League,D1,Midfielder,1
+fh_ec1735b53f5d,Talia,Schenck,Princeton,Ivy League,D1,Forward,0
+fh_008a5ef6624c,Molly,Nye,Princeton,Ivy League,D1,Midfielder,0
+fh_f81a71422bd0,Grace,Anne McCooey,Princeton,Ivy League,D1,Forward,0
+fh_b58f100c07bd,Libby,Smith,Princeton,Ivy League,D1,Goalkeeper,0
+fh_5fbf54c30f5b,Olivia,Caponiti,Princeton,Ivy League,D1,Goalkeeper,1
+fh_f75f5471bf12,Sage,Piekarski,Harvard,Ivy League,D1,Forward,1
+fh_f1a37001e9e8,Kitty,Chapple,Harvard,Ivy League,D1,Midfielder,1
+fh_2bb9331af343,Fiene,Oerlemans,Harvard,Ivy League,D1,Midfielder,1
+fh_b6aa3f5dacf8,Lucy,Barker,Harvard,Ivy League,D1,Forward,0
+fh_19a7c93c37a4,Rosa,Kooijmans,Harvard,Ivy League,D1,Midfielder,1
+fh_718c3fd6c716,Bronte-May,Brough,Harvard,Ivy League,D1,Defender,1
+fh_404126e374ff,Tilly,Butterworth,Harvard,Ivy League,D1,Midfielder,1
+fh_0404316d3ecd,Josephine,Carollo,Harvard,Ivy League,D1,Midfielder,0
+fh_1a5c98620f48,Caroline,Morris,Harvard,Ivy League,D1,Forward,0
+fh_8f393d5136fd,Brooke,Chandler,Harvard,Ivy League,D1,Defender,1
+fh_d31cf61fe69c,Charlotte,Casiraghi,Harvard,Ivy League,D1,Defender,0
+fh_87e41de736ef,Emily,Bronckers,Harvard,Ivy League,D1,Forward,0
+fh_eddc2e59b025,Kate,Oliver,Harvard,Ivy League,D1,Forward,0
+fh_e77dbade97cc,Lara,Beekhuis,Harvard,Ivy League,D1,Midfielder,1
+fh_77b041b81eae,Paige,Cornelius,Harvard,Ivy League,D1,Midfielder,1
+fh_d46b320b6a5f,Cara,Cronin,Harvard,Ivy League,D1,Forward,0
+fh_7dfb273b29c1,Linde,Burger,Harvard,Ivy League,D1,Goalkeeper,1
+fh_2c0fb3a4c1aa,Shakila,Keable,Harvard,Ivy League,D1,Midfielder,0
+fh_22a19e4edc06,Mia,Karine Myklebust,Brown,Ivy League,D1,Midfielder,1
+fh_97887aa22a9a,Kiersten,Smith,Brown,Ivy League,D1,Forward,1
+fh_dbfc26c00095,Lexi,Pellegrino,Brown,Ivy League,D1,Forward,1
+fh_0043e031224a,Ellie,Burger,Brown,Ivy League,D1,Forward,0
+fh_3acb25481f38,Kate,Siedem,Brown,Ivy League,D1,Midfielder,1
+fh_883c3bad7e86,Zita,Cohen,Brown,Ivy League,D1,Midfielder,0
+fh_4465207c577d,Estelle,Ballet,Brown,Ivy League,D1,Midfielder,0
+fh_604b8bc9ee03,Alexandra,Madrid,Brown,Ivy League,D1,Midfielder,1
+fh_4bae401fb089,Emily,Jury,Brown,Ivy League,D1,Midfielder,1
+fh_0b4e3e023d1e,Frances,Moriniere,Brown,Ivy League,D1,Forward,0
+fh_26dd9cab5bea,Lucy,Adams,Brown,Ivy League,D1,Midfielder,1
+fh_c2da53421412,Gretchen,Scott,Brown,Ivy League,D1,Midfielder,0
+fh_09396f449368,Jule,Rothenberger,Brown,Ivy League,D1,Midfielder,0
+fh_7087ef0506ec,Kylee,Del Monte,Brown,Ivy League,D1,Goalkeeper,0
+fh_45e7e44dfa53,Ellie,Parker,Brown,Ivy League,D1,Goalkeeper,1
+fh_34a8758d67cb,Kate,Consoli,Columbia,Ivy League,D1,Defender,0
+fh_5520b25f20d7,Emma,Reilly,Columbia,Ivy League,D1,Defender,1
+fh_9e79aca09a32,Sam,Petrucco,Columbia,Ivy League,D1,Midfielder,1
+fh_eb376431334e,Agustina,Solari Etcheberry,Columbia,Ivy League,D1,Defender,0
+fh_aa572cbc8196,Lizzie,Adams,Columbia,Ivy League,D1,Defender,1
+fh_01442dfd3358,Jacinta,Solari Etcheberry,Columbia,Ivy League,D1,Forward,1
+fh_b2f95c7c2b84,Morgan,Dwyer,Columbia,Ivy League,D1,Midfielder,0
+fh_073551acbcb3,Delfina,Gonzalez Lobo,Columbia,Ivy League,D1,Defender,1
+fh_c25310d49191,Sophia,Abate,Columbia,Ivy League,D1,Forward,1
+fh_97654bda000c,Izzy,Kaczor,Columbia,Ivy League,D1,Forward,1
+fh_fd0b2e35bd98,Nicole,Campolattaro,Columbia,Ivy League,D1,Forward,0
+fh_e29580360af1,Mckenzie,Bloom,Columbia,Ivy League,D1,Forward,1
+fh_6a7b0309d396,Kiley,Liddell,Columbia,Ivy League,D1,Defender,0
+fh_3d0756ca9ce5,Maya,Raphael,Columbia,Ivy League,D1,Defender,0
+fh_debd456e5bdd,Margot,Houle,Columbia,Ivy League,D1,Goalkeeper,1
+fh_25a22aca0800,Sarah,Ding,Penn,Ivy League,D1,Midfielder,0
+fh_0f2c2027bbf3,Lucy,Mangat,Penn,Ivy League,D1,Midfielder,0
+fh_06d503e7692c,Ellie,Almeida,Penn,Ivy League,D1,Defender,1
+fh_68831b80b39f,Alexis,Williams,Penn,Ivy League,D1,Forward,0
+fh_ccaf2c5adb0e,Honor,Roberts,Penn,Ivy League,D1,Forward,1
+fh_34bdcf4c2821,Sydney,Mandato,Penn,Ivy League,D1,Midfielder,1
+fh_873bf316fe80,Beau,Lilly Barrington-Hibbert,Penn,Ivy League,D1,Defender,0
+fh_cb94fc21defb,Riley,Thomson,Penn,Ivy League,D1,Forward,1
+fh_ade4fee531f1,Emma,Nahon,Penn,Ivy League,D1,Forward,1
+fh_f4d314cf912b,Megan,Frank,Penn,Ivy League,D1,Midfielder,0
+fh_89675ed7c046,Philine,Klas,Penn,Ivy League,D1,Defender,1
+fh_5d45f3ed25ad,Naomi,Esterowitz,Penn,Ivy League,D1,Forward,0
+fh_8b8d863dd4a0,Livia,Loozen,Penn,Ivy League,D1,Forward,1
+fh_8e6201f577ff,Maxi,Aranowitz,Penn,Ivy League,D1,Defender,1
+fh_49b037efa6d6,Darcey,Chapman,Penn,Ivy League,D1,Midfielder,0
+fh_76d568674598,Ava,Hughes,Penn,Ivy League,D1,Goalkeeper,0
+fh_1ec80d288387,Ruby,de Frees,Penn,Ivy League,D1,Goalkeeper,1
+fh_54456231751f,Kaitlyn,Chang,Yale,Ivy League,D1,Midfielder,1
+fh_e4e7055632a9,Poppy,Beales,Yale,Ivy League,D1,Forward,1
+fh_b0d0491fe924,Carys,Isherwood,Yale,Ivy League,D1,Midfielder,1
+fh_ddc23038fad3,Carys,Donahoe,Yale,Ivy League,D1,Midfielder,0
+fh_f7ffa36ac4ab,Victoria,Collee,Yale,Ivy League,D1,Midfielder,1
+fh_5ed3464abf51,Tabs,Collier,Yale,Ivy League,D1,Forward,0
+fh_8a81ec88a1c2,Ymre,Massée,Yale,Ivy League,D1,Forward,1
+fh_a482bd60b90b,Lauren,Venter,Yale,Ivy League,D1,Forward,1
+fh_a9e5a0f10571,CC,Wolf,Yale,Ivy League,D1,Midfielder,0
+fh_63e536eeda44,Amelie,Schwarzkopf,Yale,Ivy League,D1,Goalkeeper,1
+fh_2b9564a2319f,Maddie,Shepherd,Yale,Ivy League,D1,Goalkeeper,0
+fh_f3a399896c55,Paige,Jackson,Fairfield,Northeast Conference,D1,Goalkeeper,0
+fh_9b6465dc2a4d,Alex,Senior,Fairfield,Northeast Conference,D1,Forward,1
+fh_e81161001696,Rory,Saxon,Fairfield,Northeast Conference,D1,Forward,0
+fh_75a8a7b088bb,Maggie,Dowd,Fairfield,Northeast Conference,D1,Midfielder,0
+fh_c486868e2e2e,Alyse,Wanchisen,Fairfield,Northeast Conference,D1,Midfielder,0
+fh_21557e7adb92,Catherine,Fitzgerald,Fairfield,Northeast Conference,D1,Defender,1
+fh_48722e240fe7,Kaelyn,Fogelson,Fairfield,Northeast Conference,D1,Forward,1
+fh_c0415779188a,Pilar,Mengotti,Fairfield,Northeast Conference,D1,Defender,1
+fh_b9e4cc30f2b0,Kelley,Monahan,Fairfield,Northeast Conference,D1,Defender,0
+fh_d0165637ce00,Beatrice,Loevenich,Fairfield,Northeast Conference,D1,Forward,0
+fh_a99c9aba2197,Payton,Rahn,Fairfield,Northeast Conference,D1,Goalkeeper,1
+fh_87eb03492d61,Kylie,McKinley,Dartmouth,Ivy League,D1,Goalkeeper,0
+fh_f9705f12e4c7,Raina,Johns,Dartmouth,Ivy League,D1,Defender,1
+fh_9d58f89fd108,Megan,Spear,Dartmouth,Ivy League,D1,Midfielder,0
+fh_31bbdda799f0,Gemma,Franco,Dartmouth,Ivy League,D1,Forward,0
+fh_c2b326d6f243,Ally,Brosie,Dartmouth,Ivy League,D1,Midfielder,0
+fh_90c0e353d331,Lilly,Venezia,Dartmouth,Ivy League,D1,Forward,0
+fh_c5b2465d4adf,Riley,Dumigan,Dartmouth,Ivy League,D1,Forward,1
+fh_2ae3d4a40b9b,Amelie,Luessmann,Dartmouth,Ivy League,D1,Forward,0
+fh_213772b301e8,Georgia,Thornton,Dartmouth,Ivy League,D1,Midfielder,0
+fh_a8842c4a2ec6,Katherina,Cohen,Dartmouth,Ivy League,D1,Defender,0
+fh_eb687a4dbef7,Olivia,Galiotos,Dartmouth,Ivy League,D1,Midfielder,1
+fh_1998a6aad4b9,Ella,Bowman,Dartmouth,Ivy League,D1,Defender,1
+fh_58fc0cebcd56,Lucia,Campaño,Dartmouth,Ivy League,D1,Midfielder,1
+fh_ed638b2b94fc,Madeline,Windsor,Dartmouth,Ivy League,D1,Defender,0
+fh_4b0a5ae4b903,Isabel,Andrews,Dartmouth,Ivy League,D1,Goalkeeper,0
+fh_6b63f41e3dfe,Ruby,Walsh,Dartmouth,Ivy League,D1,Defender,1
+fh_f54c69e8c925,Zoe,Schaffer,Dartmouth,Ivy League,D1,Forward,0
+fh_d29953ddbe0c,Ava,Russo,Dartmouth,Ivy League,D1,Defender,0
+fh_dac644f31fca,Alex,Sewell,Dartmouth,Ivy League,D1,Forward,0
+fh_9f9ab71881e0,Ava,Carlson,Dartmouth,Ivy League,D1,Goalkeeper,1
+fh_7e03565bd102,Florentina,Terra,Dartmouth,Ivy League,D1,Midfielder,1
+fh_fb2957339c59,Ciara,Ryan,Merrimack,Northeast Conference,D1,Forward,1
+fh_758ec4d1bf21,Gianna,Cioni,Merrimack,Northeast Conference,D1,Forward,1
+fh_9d4f0c86fb78,Ayla,Hallock,Merrimack,Northeast Conference,D1,Midfielder,0
+fh_5b9e9bb0930d,Amaya,Smith,Merrimack,Northeast Conference,D1,Midfielder,0
+fh_7f22faba3186,Jade,Shabo,Merrimack,Northeast Conference,D1,Midfielder,1
+fh_de2b3dfd2135,Gracie,Lloyd,Merrimack,Northeast Conference,D1,Midfielder,1
+fh_54ca33d32784,Kaitlyn,Welsh,Merrimack,Northeast Conference,D1,Midfielder,1
+fh_b1d192b351aa,Paige,Degeorge,Merrimack,Northeast Conference,D1,Forward,1
+fh_8e1ed01dd480,Whitney,Dacko,Merrimack,Northeast Conference,D1,Midfielder,0
+fh_ee08bf093a08,Izzy,Breslin,Merrimack,Northeast Conference,D1,Forward,0
+fh_97846138be59,Abigail,Boudreau,Merrimack,Northeast Conference,D1,Goalkeeper,0
+fh_f5aff3075a92,Isabelle,Gardiner,Merrimack,Northeast Conference,D1,Goalkeeper,1
+fh_5dbddf8c9537,Kayla,Whitters,Merrimack,Northeast Conference,D1,Goalkeeper,0
+fh_8043d9e153ad,Ava,Bleier,Quinnipiac,Big East Conference,D1,Forward,0
+fh_d72bae660a51,Laci,Coppola,Quinnipiac,Big East Conference,D1,Forward,0
+fh_5e05972f3f56,Lauren,Keyte,Quinnipiac,Big East Conference,D1,Midfielder,1
+fh_0a71e930019c,Emma,Nelson,Quinnipiac,Big East Conference,D1,Midfielder,0
+fh_77f78dd8742e,Katie,Shanahan,Quinnipiac,Big East Conference,D1,Defender,1
+fh_ff2b4c7558cb,Francisca,Eschoyez,Quinnipiac,Big East Conference,D1,Midfielder,1
+fh_1176fc716495,Mo,Quaile,Quinnipiac,Big East Conference,D1,Midfielder,1
+fh_eb5b2dd85bd0,Lauren,Kane,Quinnipiac,Big East Conference,D1,Midfielder,0
+fh_9521d14712a2,Martina,Calveira,Quinnipiac,Big East Conference,D1,Forward,1
+fh_93cab8b95564,Lucia,Donati,Quinnipiac,Big East Conference,D1,Midfielder,1
+fh_34823303e129,Zoe,Bjelac,Quinnipiac,Big East Conference,D1,Defender,0
+fh_1447678fa3bf,Cristina,Torres,Quinnipiac,Big East Conference,D1,Goalkeeper,1
+fh_7d6152d40892,Cameron,Brower,Quinnipiac,Big East Conference,D1,Forward,1
+fh_99f353cacd79,Lily,Wolfe,Quinnipiac,Big East Conference,D1,Defender,0
+fh_d646d76a80fd,Jule,Hoefer,Quinnipiac,Big East Conference,D1,Midfielder,1
+fh_f67f5ebf7637,Audrey,Everett,Quinnipiac,Big East Conference,D1,Goalkeeper,0
+fh_850caa90cb93,Brianna,Cooper,Sacred Heart,Northeast Conference,D1,Goalkeeper,1
+fh_e9315d316dcc,Bell,Mazza,Sacred Heart,Northeast Conference,D1,Midfielder,0
+fh_011d9b13ead2,Bridget,McLaughlin,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_e0a013aa8e32,Ines,Braithwaite,Sacred Heart,Northeast Conference,D1,Forward,1
+fh_757bf4807cf0,Emma-Rose,Phillips,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_0467327d87ea,Erin,Lynch,Sacred Heart,Northeast Conference,D1,Midfielder,0
+fh_3d8827b285b9,Sophia,DePrima,Sacred Heart,Northeast Conference,D1,Midfielder,1
+fh_fafb33235d72,Celia,Benson,Sacred Heart,Northeast Conference,D1,Midfielder,1
+fh_673a0937a67a,Cate,McConaghy,Sacred Heart,Northeast Conference,D1,Midfielder,1
+fh_3075c10f2ef1,Ruby,Butler,Sacred Heart,Northeast Conference,D1,Goalkeeper,0
+fh_cd45406677f5,Hanna,Hasso,Sacred Heart,Northeast Conference,D1,Midfielder,0
+fh_14304dba4d32,Amelia,Pellegrini,Sacred Heart,Northeast Conference,D1,Midfielder,1
+fh_a6a47947a68e,Lizzie,Day,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_396a4a19fdfa,Blaire,Sparks,Sacred Heart,Northeast Conference,D1,Midfielder,1
+fh_f5a521a6cd6e,Cassie,Chapjian,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_0397ca1e2314,Ella,Barrett,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_bcfb76630ecd,Raena,Crandall,Sacred Heart,Northeast Conference,D1,Forward,0
+fh_f2b26b3b2108,Ang,Borisow,Rider,Northeast Conference,D1,Midfielder,1
+fh_3c29a4eda1f5,Kate,Mahmud,Rider,Northeast Conference,D1,Defender,1
+fh_a76e200692de,Amanda,Walker,Rider,Northeast Conference,D1,Forward,0
+fh_1c5fe304a703,Semra,Said,Rider,Northeast Conference,D1,Forward,1
+fh_c3a59a5aec9d,Jaime,Haas,Rider,Northeast Conference,D1,Forward,0
+fh_e3a28fcbd28d,Valeria,Perales,Rider,Northeast Conference,D1,Forward,1
+fh_4fa14aa34655,Megan,Normile,Rider,Northeast Conference,D1,Defender,1
+fh_4a0a1b8e12b2,Martina,de Cespedes,Rider,Northeast Conference,D1,Forward,1
+fh_640d734b8f4a,Samantha,Biondi,Rider,Northeast Conference,D1,Forward,0
+fh_ad6a1e411971,Anna,Finn,Rider,Northeast Conference,D1,Defender,1
+fh_4d1135501dce,Ryleigh,Damminger,Rider,Northeast Conference,D1,Forward,1
+fh_ffd5ea1105cd,Mackenzie,Smith,Rider,Northeast Conference,D1,Forward,1
+fh_6c153bff8c74,Hailey,Hoffman,Rider,Northeast Conference,D1,Defender,0
+fh_628bad5ca935,Emma,Bonshak,Rider,Northeast Conference,D1,Defender,1
+fh_00a5b27bdba6,Jade,Regnart,Rider,Northeast Conference,D1,Goalkeeper,1
+fh_d99d78545976,Riley,Hannick,Ball St.,Mid-American Conference,D1,Forward,0
+fh_f121ac52d76c,Caroline,Massey,Ball St.,Mid-American Conference,D1,Forward,0
+fh_1d74735f78d4,Emma,van Hal,Ball St.,Mid-American Conference,D1,Midfielder,1
+fh_e7f84614eb05,Caity,McGough,Ball St.,Mid-American Conference,D1,Midfielder,1
+fh_05e2d35a5182,Julia,Verratti,Ball St.,Mid-American Conference,D1,Forward,1
+fh_4cdcf00169b4,Reagan,Kunkle,Ball St.,Mid-American Conference,D1,Midfielder,0
+fh_178efd07fcc3,Ellie,Francois,Ball St.,Mid-American Conference,D1,Defender,1
+fh_c645fc3eccc4,Braiden,Scheffler,Ball St.,Mid-American Conference,D1,Midfielder,0
+fh_2f3b8e3bb53a,Christine,Ditizio,Ball St.,Mid-American Conference,D1,Forward,1
+fh_aadd79bba174,Cali,Hyman,Ball St.,Mid-American Conference,D1,Goalkeeper,0
+fh_dd204ec5b1db,Carleigh,Hofelich,Ball St.,Mid-American Conference,D1,Goalkeeper,1
+fh_84183fa0d7f3,Sloane,Wearren,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_087c3624ce49,Riley,Mazzalupi,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_077cd4832207,Kylie,Coughlin,Miami (OH),Mid-American Conference,D1,Defender,1
+fh_339f1b6f6d07,Maggie,Reed,Miami (OH),Mid-American Conference,D1,Midfielder,0
+fh_8d91fec0db18,Elena,Schumacher,Miami (OH),Mid-American Conference,D1,Forward,0
+fh_0cef0da89225,Justina,Intzes,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_ef8b4f7a56d0,Paula,Navarro,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_57589008368b,Berta,Mata,Miami (OH),Mid-American Conference,D1,Defender,1
+fh_3de5bc66a7f2,Abby,Moore,Miami (OH),Mid-American Conference,D1,Defender,0
+fh_81825128f2a6,Becca,Lawn,Miami (OH),Mid-American Conference,D1,Defender,1
+fh_181c9f251775,Lucia,Ventos,Miami (OH),Mid-American Conference,D1,Defender,1
+fh_fe24c8f9f6e6,Finley,Payne,Miami (OH),Mid-American Conference,D1,Forward,0
+fh_9ef1c096f689,Bet,Gifra,Miami (OH),Mid-American Conference,D1,Forward,1
+fh_d4fe0c53e475,Virginia,Olin,Miami (OH),Mid-American Conference,D1,Forward,0
+fh_6355fb707c36,Judit,Garcia Gregori,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_ba52744d3fb3,Meg,Canfield,Miami (OH),Mid-American Conference,D1,Midfielder,0
+fh_c11818568a7e,Avery,Kuzmicky,Miami (OH),Mid-American Conference,D1,Forward,0
+fh_141a98ebab3d,Clara,Bertolot,Miami (OH),Mid-American Conference,D1,Midfielder,0
+fh_2b70dc906038,Imke,Breedijk,Miami (OH),Mid-American Conference,D1,Midfielder,0
+fh_a817acdb64b7,Jülia,Fernandez,Miami (OH),Mid-American Conference,D1,Defender,1
+fh_778d5a104ad2,Malena,Sabez,Miami (OH),Mid-American Conference,D1,Midfielder,1
+fh_e549cee71ad3,Nicky,Sjouken,Miami (OH),Mid-American Conference,D1,Goalkeeper,1
+fh_85cf039fb137,MC,Wolz,Miami (OH),Mid-American Conference,D1,Midfielder,0
+fh_afea1047a2cb,Jilly,Lawn,Miami (OH),Mid-American Conference,D1,Defender,0
+fh_2d980b817ac8,Izzy,Hass,Miami (OH),Mid-American Conference,D1,Defender,0
+fh_b430ca8dfc75,Savanna,Henderson,Massachusetts,Mid-American Conference,D1,Midfielder,1
+fh_8c7812f929df,Sophie,Kent,Massachusetts,Mid-American Conference,D1,Midfielder,1
+fh_e2046285b727,Fiene,Jenniskens,Massachusetts,Mid-American Conference,D1,Midfielder,0
+fh_08585f73ee1a,Lina,Kroeger,Massachusetts,Mid-American Conference,D1,Defender,1
+fh_7baeff6ab008,Cara,Falconer,Massachusetts,Mid-American Conference,D1,Midfielder,1
+fh_54a2a62a48c8,Emily,Barrett,Massachusetts,Mid-American Conference,D1,Forward,1
+fh_6cc8457a50c5,Sophia,Ponzini,Massachusetts,Mid-American Conference,D1,Midfielder,0
+fh_c827dcad613d,Anna,Cowan,Massachusetts,Mid-American Conference,D1,Forward,0
+fh_5f262ae77fcc,Elani,Sherwood,Massachusetts,Mid-American Conference,D1,Forward,1
+fh_0810ddfd30b2,Izzy,Geoghegan,Massachusetts,Mid-American Conference,D1,Forward,0
+fh_3a68ec838b9a,Izzy,Larimore,Massachusetts,Mid-American Conference,D1,Defender,0
+fh_2f1a2e9133a7,Myrte,van Herwijnen,Massachusetts,Mid-American Conference,D1,Goalkeeper,1
+fh_b9753ba059ca,Katelyn,Kearns,Massachusetts,Mid-American Conference,D1,Midfielder,0
+fh_4059079af2b4,Gabrielle,Benkenstein,Massachusetts,Mid-American Conference,D1,Midfielder,1
+fh_72be95431eb5,Elena,Clococeanu,Massachusetts,Mid-American Conference,D1,Defender,1
+fh_4fa05faf0315,Kristy,Leonard,Massachusetts,Mid-American Conference,D1,Midfielder,0
+fh_ddb7126c8a8a,Macarena,Gonzalez,Massachusetts,Mid-American Conference,D1,Goalkeeper,0
+fh_4e7175412ac0,Bri,Eckenroth,Central Mich.,Mid-American Conference,D1,Forward,0
+fh_2d81176f882e,Pleun,Van Gent,Central Mich.,Mid-American Conference,D1,Defender,1
+fh_38679b07a378,Rosa,Ruiz Hellin,Central Mich.,Mid-American Conference,D1,Midfielder,0
+fh_d92bd401dc24,Hailey,Bainer,Central Mich.,Mid-American Conference,D1,Defender,1
+fh_a606dabdfe63,Sophia,Havrilla,Central Mich.,Mid-American Conference,D1,Forward,0
+fh_31a030b7a565,Shannon,Dwyer,Central Mich.,Mid-American Conference,D1,Defender,1
+fh_6fe887ec1afc,Kiley,Bowker,Central Mich.,Mid-American Conference,D1,Defender,0
+fh_365bd3a3ebe2,Carolena,Ryon,Central Mich.,Mid-American Conference,D1,Forward,1
+fh_9b29c50c97dc,Violet,Barton,Central Mich.,Mid-American Conference,D1,Midfielder,1
+fh_8877bb925735,Annabelle,Cotroneo,Central Mich.,Mid-American Conference,D1,Midfielder,1
+fh_fc3db3c0ac18,Teah,Savignano,Central Mich.,Mid-American Conference,D1,Midfielder,1
+fh_df68a1c28a20,Mora,Rulli,Central Mich.,Mid-American Conference,D1,Midfielder,1
+fh_0e0f96cf5a02,Madeleine,Krewet,Central Mich.,Mid-American Conference,D1,Forward,0
+fh_85eb10f28b50,Peyton,Pallman,Central Mich.,Mid-American Conference,D1,Midfielder,0
+fh_c93177846d56,Lola,Pardo,Central Mich.,Mid-American Conference,D1,Defender,0
+fh_2be5fd39bb3f,Molly,Claus,Central Mich.,Mid-American Conference,D1,Defender,0
+fh_49bb19622865,Cameron,Pluciennik,Central Mich.,Mid-American Conference,D1,Forward,1
+fh_719f360d73a2,Mallory,Camryn,Central Mich.,Mid-American Conference,D1,Forward,1
+fh_8239efefab1c,Ashley,Cogger,Central Mich.,Mid-American Conference,D1,Goalkeeper,1
+fh_e2bdccdf7f9b,Jenna,Billig,Central Mich.,Mid-American Conference,D1,Goalkeeper,0
+fh_f1335ad879f4,Emma,Seger,Kent St.,Mid-American Conference,D1,Forward,1
+fh_3ac030b4388b,Tess,Gately,Kent St.,Mid-American Conference,D1,Forward,0
+fh_c63ddb3db5d4,Maybritt,Duwel,Kent St.,Mid-American Conference,D1,Forward,1
+fh_76224df6eb06,Emma,Rolston,Kent St.,Mid-American Conference,D1,Forward,1
+fh_eb649146f467,Lucy,Keeler,Kent St.,Mid-American Conference,D1,Forward,0
+fh_b5ea55b1b8f5,Torie,Del Collo,Kent St.,Mid-American Conference,D1,Midfielder,0
+fh_29fd4acfe4fc,Ashlyn,Taylor,Kent St.,Mid-American Conference,D1,Midfielder,1
+fh_57707d3e9a9f,Maia,Sarrabayrouse,Kent St.,Mid-American Conference,D1,Midfielder,1
+fh_f285707cd6c7,Julianne,Conroy,Kent St.,Mid-American Conference,D1,Defender,0
+fh_6da4bd8fd94b,Mary,Kate Finnan,Kent St.,Mid-American Conference,D1,Defender,0
+fh_3a6553a68d9e,Roos,ten Pas,Kent St.,Mid-American Conference,D1,Defender,0
+fh_78aad635df4e,Marissa,Skinner,Kent St.,Mid-American Conference,D1,Defender,0
+fh_2c28a679731d,Adelaide,Gagnon,Kent St.,Mid-American Conference,D1,Forward,0
+fh_b605921c87f4,Sophia,Livingston,Kent St.,Mid-American Conference,D1,Midfielder,0
+fh_622606c1ca80,Emily,Robertson,Kent St.,Mid-American Conference,D1,Defender,0
+fh_98f76df1995b,Eva,Usoz,Kent St.,Mid-American Conference,D1,Midfielder,1
+fh_b0fb2bf14761,Lauren,Conroy,Kent St.,Mid-American Conference,D1,Defender,1
+fh_ea685f6101e9,Delfina,Larripa,Kent St.,Mid-American Conference,D1,Forward,1
+fh_d479d5fdf484,Allison,Wood,Kent St.,Mid-American Conference,D1,Goalkeeper,1
+fh_6cc8d0b672f9,Floortje,van Eijden,Kent St.,Mid-American Conference,D1,Goalkeeper,0
+fh_75fccb763b4e,Hailey,Leisering,Mercyhurst,Northeast Conference,D1,Goalkeeper,0
+fh_8221fed3c892,Emerson,Polkowski,Mercyhurst,Northeast Conference,D1,Defender,1
+fh_7f0ed8ac0ad0,Maddie,Huffer,Mercyhurst,Northeast Conference,D1,Midfielder,1
+fh_a4a81884f8ef,Lauren,Hills,Mercyhurst,Northeast Conference,D1,Midfielder,0
+fh_77c3a2c032d3,Jen,Kemp,Mercyhurst,Northeast Conference,D1,Defender,1
+fh_1ee672e111f0,Anna,Muscat,Mercyhurst,Northeast Conference,D1,Midfielder,1
+fh_fe1bbbed6f9b,Alyssa,Laubach,Mercyhurst,Northeast Conference,D1,Midfielder,0
+fh_2162e9fe1ad7,Gianna,Urcinole,Mercyhurst,Northeast Conference,D1,Defender,0
+fh_0f7e1f245de6,Morgan,Smith,Mercyhurst,Northeast Conference,D1,Forward,0
+fh_4a984b8b0e91,Elise,Horne,Mercyhurst,Northeast Conference,D1,Forward,0
+fh_f337bdbb33e8,Delaney,Lentz,Mercyhurst,Northeast Conference,D1,Defender,1
+fh_92b5d17798f2,Emma,Cociña,Mercyhurst,Northeast Conference,D1,Defender,0
+fh_b990d05743a0,Morgan,Lippa,Mercyhurst,Northeast Conference,D1,Defender,0
+fh_db7d008064f6,Olivia,Cranston,Mercyhurst,Northeast Conference,D1,Forward,0
+fh_bad06938b415,Skylar,Sarge,Mercyhurst,Northeast Conference,D1,Defender,0
+fh_974b9aefe46b,Delfina,Magro,Mercyhurst,Northeast Conference,D1,Midfielder,1
+fh_8c063a86242b,Rhyden,Wheldon,Mercyhurst,Northeast Conference,D1,Goalkeeper,0
+fh_258de8155700,Louise,Pert,Mercyhurst,Northeast Conference,D1,Goalkeeper,1
+fh_76094f6c7983,Erika,Parker,Wagner,Northeast Conference,D1,Midfielder,1
+fh_d4695e70a9a2,Maddie,Ciancitto,Wagner,Northeast Conference,D1,Defender,0
+fh_ae0f3759f769,Floortje,Leunisse,Wagner,Northeast Conference,D1,Midfielder,1
+fh_9b82b44febef,Juliana,Gonzales,Wagner,Northeast Conference,D1,Forward,0
+fh_ba06681a7d97,Hailey,Bianchino,Wagner,Northeast Conference,D1,Midfielder,1
+fh_1150f26818a1,Lauren,Frye,Wagner,Northeast Conference,D1,Defender,0
+fh_993a77016e60,Noor,van Duin,Wagner,Northeast Conference,D1,Midfielder,1
+fh_8c5ea4e52767,Felicitas,Herrero,Wagner,Northeast Conference,D1,Forward,0
+fh_49166251faa5,Abby,Reenock,Wagner,Northeast Conference,D1,Midfielder,0
+fh_8543df678516,Amelia,Gonzalez,Wagner,Northeast Conference,D1,Midfielder,0
+fh_b9f406d1b61a,Kayla,Sykes,Wagner,Northeast Conference,D1,Midfielder,0
+fh_429445433b38,Ava,DePietro,Wagner,Northeast Conference,D1,Forward,0
+fh_a713a776b0f1,Julie,Povel,Wagner,Northeast Conference,D1,Forward,1
+fh_9b1ff7e4055b,Victoria,Gonzalez-Lopez,Wagner,Northeast Conference,D1,Forward,1
+fh_2802d6de079c,Julia,de Leeuw,Wagner,Northeast Conference,D1,Defender,1
+fh_c14b7c60c167,Saar,van Dalen,Wagner,Northeast Conference,D1,Goalkeeper,1
+fh_14e1ac9494e5,Sam,Black,Wagner,Northeast Conference,D1,Goalkeeper,0
+fh_679d78cc7355,Ella,Miura,LIU,Northeast Conference,D1,Midfielder,0
+fh_9a37645a3a57,Lotte,Haagmans,LIU,Northeast Conference,D1,Forward,1
+fh_eed4abc42e71,Tess,Termars,LIU,Northeast Conference,D1,Forward,1
+fh_bcab4d24d3bb,Anne,Daaman,LIU,Northeast Conference,D1,Defender,0
+fh_cb3c890b1ed7,Caitlyn,Guilfoil,LIU,Northeast Conference,D1,Midfielder,0
+fh_fe2a5bcc655d,Georgia,Dudon,LIU,Northeast Conference,D1,Midfielder,1
+fh_d39298b2e1d3,Rosa,Witvliet,LIU,Northeast Conference,D1,Defender,0
+fh_4e4870de196b,Maria,Ippolito,LIU,Northeast Conference,D1,Midfielder,0
+fh_9132ad0d9f28,Juana,Laskowski,LIU,Northeast Conference,D1,Midfielder,1
+fh_df2a88f0426d,Emma,Capparelli,LIU,Northeast Conference,D1,Goalkeeper,0
+fh_1fd119271f5e,Isabelle,Morton,Stonehill,Northeast Conference,D1,Goalkeeper,1
+fh_39c3e0069ea5,Maia,Kimball,Stonehill,Northeast Conference,D1,Forward,0
+fh_edce93e30873,Makayla,Strickulis,Stonehill,Northeast Conference,D1,Forward,1
+fh_0accae7b6a31,Karleigh,Mirabile,Stonehill,Northeast Conference,D1,Forward,0
+fh_c7866859017c,Sarah,Latham,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_9c8d7c855c0f,Mary,Collins,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_6be81a107195,Sadie,Elion,Stonehill,Northeast Conference,D1,Forward,0
+fh_dcf12954c3ee,Olivia,Prior,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_993cfb384520,Skylar,Fiske,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_5fd258d65aa3,Emma,McGrory,Stonehill,Northeast Conference,D1,Midfielder,0
+fh_450cdbc28f41,Delaney,Wojnarowicz,Stonehill,Northeast Conference,D1,Forward,0
+fh_9918e4f721e2,Havana,De Roeck,Stonehill,Northeast Conference,D1,Forward,1
+fh_00c614f9db35,Ellia,Delisle,Stonehill,Northeast Conference,D1,Forward,0
+fh_af0509505501,Megan,McDowell,Stonehill,Northeast Conference,D1,Forward,0
+fh_422d82342546,Isa,Houben,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_c680e6f950d1,Ailish,Kilbride,Stonehill,Northeast Conference,D1,Midfielder,0
+fh_80cb56d87735,Siena,De Roeck,Stonehill,Northeast Conference,D1,Midfielder,1
+fh_562d637e04ea,Siobhan,Landers,Stonehill,Northeast Conference,D1,Midfielder,0
+fh_a1c205e5410b,Jordan,Gagliastro,New Haven,Northeast Conference,D1,Forward,0
+fh_6bb4c8d7dbf6,Eliza,Caven,New Haven,Northeast Conference,D1,Defender,1
+fh_75ce6bc50bed,Brooke,Foucault,New Haven,Northeast Conference,D1,Defender,0
+fh_c7f99c8c720e,Emma,Beaujouan,New Haven,Northeast Conference,D1,Forward,1
+fh_183ec565ad90,Emma,Hulslander,New Haven,Northeast Conference,D1,Midfielder,0
+fh_ae5ffbc5fa8d,Angela,Simou,New Haven,Northeast Conference,D1,Midfielder,0
+fh_cd529909f3a5,Hailey,Sullivan,New Haven,Northeast Conference,D1,Midfielder,0
+fh_651859147dbd,Riley,Schoonmaker,New Haven,Northeast Conference,D1,Defender,1
+fh_e6704b375d9b,Taylor,Amstutz,New Haven,Northeast Conference,D1,Midfielder,0
+fh_e8ad498772f8,Lauren,Schoonmaker,New Haven,Northeast Conference,D1,Forward,0
+fh_6cb1174acef8,Abbie,Volfman,New Haven,Northeast Conference,D1,Midfielder,1
+fh_43abea72c569,Ali,Kowalski,New Haven,Northeast Conference,D1,Forward,0
+fh_c99fd1a64e8c,Erin,Smith,New Haven,Northeast Conference,D1,Forward,1
+fh_0daa3588c2ff,Ashley,Gambino,New Haven,Northeast Conference,D1,Midfielder,0
+fh_bd50ea0e51ea,Kristen,MacAuley,New Haven,Northeast Conference,D1,Defender,0
+fh_50221b84ba2e,Allie,Brown,New Haven,Northeast Conference,D1,Midfielder,1
+fh_3340ebbb40db,Rae,Kline,New Haven,Northeast Conference,D1,Goalkeeper,0
+fh_36cb4238a210,Cara,Lambert,New Haven,Northeast Conference,D1,Goalkeeper,0
+fh_bbe40726e841,Anne,Marie Martin,New Haven,Northeast Conference,D1,Goalkeeper,0
+fh_bd79a64dc11a,Madison,Waldspurger,Saint Francis,Northeast Conference,D1,Defender,1
+fh_4af0239d0a51,Anna,Commero,Saint Francis,Northeast Conference,D1,Forward,0
+fh_1d879bbfc01a,Madilyn,Donmoyer,Saint Francis,Northeast Conference,D1,Defender,1
+fh_ab897bf04729,Emilee,Myers,Saint Francis,Northeast Conference,D1,Defender,1
+fh_93f4c33cab32,Grace,Reed,Saint Francis,Northeast Conference,D1,Forward,0
+fh_6df20c0a4298,Brooklyn,Widdess,Saint Francis,Northeast Conference,D1,Midfielder,0
+fh_c48cf342e264,Cruz,Cánepa,Saint Francis,Northeast Conference,D1,Midfielder,1
+fh_041bb19e407b,Morgan,Smeltz,Saint Francis,Northeast Conference,D1,Midfielder,0
+fh_295170a6f743,Avery,Bradburn,Saint Francis,Northeast Conference,D1,Defender,0
+fh_e9cbb1fd27c9,Hailee,Adams,Saint Francis,Northeast Conference,D1,Defender,0
+fh_e416aaebad80,Josefina,Sayal Aguirre,Saint Francis,Northeast Conference,D1,Defender,1
+fh_9689f36f95be,Hannah,Capo,Saint Francis,Northeast Conference,D1,Forward,0
+fh_06f9b5404a05,Julia,Barto,Saint Francis,Northeast Conference,D1,Defender,0
+fh_a93569751ce4,Ryan,Engleman,Saint Francis,Northeast Conference,D1,Forward,0
+fh_5fe8cb83cf99,Sofia,Marciano,Saint Francis,Northeast Conference,D1,Midfielder,1
+fh_b63c16654788,T,Ciaccia,Saint Francis,Northeast Conference,D1,Forward,0
+fh_4b808b2b2179,Addie,Sholly,Saint Francis,Northeast Conference,D1,Midfielder,1
+fh_aa3711c723ec,Gianna,Lambert,Saint Francis,Northeast Conference,D1,Forward,0
+fh_77ac536bb6bd,Kylee,Hager,Saint Francis,Northeast Conference,D1,Forward,0
+fh_4408fbc80a33,Delaney,Amole,Saint Francis,Northeast Conference,D1,Defender,0
+fh_76a02cd1f5f3,Piper,Almy,Saint Francis,Northeast Conference,D1,Goalkeeper,0
+fh_fde0c01c55fe,Mia,DiGenova,Saint Francis,Northeast Conference,D1,Goalkeeper,1
+fh_08a869f2b9cf,Julia,Carrozza,Holy Cross,Patriot League,D1,Midfielder,1
+fh_5c77a5e6b545,Maya,Zahlan,Holy Cross,Patriot League,D1,Defender,0
+fh_18b4553c4f38,Maguire,Sturgis,Holy Cross,Patriot League,D1,Midfielder,1
+fh_45de0ad328de,Coley,Leo,Holy Cross,Patriot League,D1,Forward,0
+fh_d2a6d022e9e6,Maeve,Kiernan,Holy Cross,Patriot League,D1,Midfielder,1
+fh_3869012b993a,Ainsley,Clough,Holy Cross,Patriot League,D1,Midfielder,0
+fh_fad04dc9269a,Mia,McCloskey,Holy Cross,Patriot League,D1,Goalkeeper,1
+fh_ad9ac70f5dd4,Charlotte,Powers,Holy Cross,Patriot League,D1,Defender,0
+fh_2b30f128a5fd,Megan,Schienbein,Holy Cross,Patriot League,D1,Defender,1
+fh_c70b25672b59,Rachel,Egan,Holy Cross,Patriot League,D1,Defender,1
+fh_eb1bfab488ea,Martina,di Gregorio Giralt,Holy Cross,Patriot League,D1,Forward,0
+fh_6f904eef4403,Marissa,MacLean,Holy Cross,Patriot League,D1,Midfielder,1
+fh_8dcea0f073e0,Kendall,Brady,Holy Cross,Patriot League,D1,Forward,1
+fh_6ab30bc40fce,Madison,Clark,Holy Cross,Patriot League,D1,Goalkeeper,0
+fh_82b657ae4dcb,Olivia,Krey,Lafayette,Patriot League,D1,Midfielder,0
+fh_fa2a38db944d,Emma,Maher,Lafayette,Patriot League,D1,Forward,0
+fh_252c275b99ef,Stella,Malinowski,Lafayette,Patriot League,D1,Midfielder,1
+fh_62d7cd9b3e8b,Makenzie,Switzer,Lafayette,Patriot League,D1,Defender,1
+fh_910bc6eeb03b,Maddie,Evans,Lafayette,Patriot League,D1,Forward,1
+fh_02bfbf854540,Ines,Araujo,Lafayette,Patriot League,D1,Defender,0
+fh_6196e5c3b023,Lauren,Kurek,Lafayette,Patriot League,D1,Forward,0
+fh_e498ec09077b,Catalina,Rubel,Lafayette,Patriot League,D1,Forward,0
+fh_d480dc6027f5,Lea,Good,Lafayette,Patriot League,D1,Forward,1
+fh_3972be898739,Katie,Gibb,Lafayette,Patriot League,D1,Defender,1
+fh_718b564aa671,Naomi,George,Lafayette,Patriot League,D1,Midfielder,0
+fh_40e621b50efd,Ellie,Barton,Lafayette,Patriot League,D1,Forward,0
+fh_367a46c5238c,Josephine,van Wijk,Lafayette,Patriot League,D1,Midfielder,1
+fh_40a0c4c278c7,Lena,Thedrian,Lafayette,Patriot League,D1,Defender,1
+fh_815b07c7cb84,Rosalie,van Gool,Lafayette,Patriot League,D1,Midfielder,1
+fh_851b48fff3ab,Raffi,Fragomeni,Lafayette,Patriot League,D1,Goalkeeper,1
+fh_4282c4b4ccd9,Evelyn,Melograna,Lehigh,Patriot League,D1,Defender,0
+fh_94facb89414b,Katie,McCaffrey,Lehigh,Patriot League,D1,Midfielder,0
+fh_1045dba54e9d,Jordyn,Pepper,Lehigh,Patriot League,D1,Forward,0
+fh_781d6c193016,Aubrey,Ide,Lehigh,Patriot League,D1,Forward,1
+fh_573aeec19543,Georgia,Reynolds,Lehigh,Patriot League,D1,Defender,0
+fh_93d1eeafef44,Riley,Thurston,Lehigh,Patriot League,D1,Forward,1
+fh_80f4a4e1f961,Katie,Murphy,Lehigh,Patriot League,D1,Midfielder,0
+fh_7299fa1924bc,Viola,Diorio,Lehigh,Patriot League,D1,Forward,0
+fh_8f68188d4504,Samantha,Hillman,Lehigh,Patriot League,D1,Midfielder,0
+fh_0324ddcb498b,Gracen,Brant,Lehigh,Patriot League,D1,Forward,0
+fh_4a54d2779186,Annabelle,Strange,Lehigh,Patriot League,D1,Defender,0
+fh_90fc59fdd5c2,KK,Sauve,Lehigh,Patriot League,D1,Defender,1
+fh_4d9a1b99dc8d,Lily,Burnside,Lehigh,Patriot League,D1,Goalkeeper,0
+fh_55dcf3ceac63,Kate,Burgess,Lehigh,Patriot League,D1,Goalkeeper,1
+fh_35c3f93d31a8,Jordan,Reicher,American,Patriot League,D1,Forward,1
+fh_05e8de71e0f5,Jill,DuVarney,American,Patriot League,D1,Forward,0
+fh_514635b88f4d,Skylar,Duffy,American,Patriot League,D1,Defender,0
+fh_e287ed643b4c,Sophie,Willemse,American,Patriot League,D1,Defender,1
+fh_bde0965e630f,Kaleigh,Missimer,American,Patriot League,D1,Midfielder,0
+fh_10fd3fea6a8d,Elle,Ridge,American,Patriot League,D1,Midfielder,1
+fh_77798374954c,Alyssa,Freeman,American,Patriot League,D1,Midfielder,1
+fh_f31c5c6fb45b,Agustina,Roffo,American,Patriot League,D1,Midfielder,1
+fh_8cccbc22ea48,Kylie,Briggs,American,Patriot League,D1,Midfielder,0
+fh_6c8f6d06994d,Kendall,Varty,American,Patriot League,D1,Midfielder,0
+fh_84827ecd8b70,Sydney,Huddleston,American,Patriot League,D1,Midfielder,0
+fh_bab1bf8f4d8f,Ninthe,Botman,American,Patriot League,D1,Forward,1
+fh_879b5af0340b,Emilia,Winkler,American,Patriot League,D1,Midfielder,1
+fh_fcc83c8f7beb,Maura,Read,American,Patriot League,D1,Midfielder,0
+fh_e0cc2a4d90c8,Maddy,Snyder,American,Patriot League,D1,Defender,0
+fh_a4a65106b5db,Olivia,Morraye,American,Patriot League,D1,Defender,1
+fh_71ef2f61ba3a,Lotti,Süme,American,Patriot League,D1,Defender,1
+fh_4add11ca253c,Mia,Edwards,American,Patriot League,D1,Defender,1
+fh_cd251d3664af,Emma,Guydish,American,Patriot League,D1,Forward,0
+fh_17e630e15477,Pauline,Gineste,American,Patriot League,D1,Goalkeeper,1
+fh_9b345713a085,Teagan,Harmon,American,Patriot League,D1,Goalkeeper,0
+fh_fb0a383ddb34,Ryane,Fisahn,Bucknell,Patriot League,D1,Forward,1
+fh_ce24f980a880,Reese,Czajkowski,Bucknell,Patriot League,D1,Forward,1
+fh_926adcf5789e,Julia,Corropolese,Bucknell,Patriot League,D1,Defender,0
+fh_7c47dd166998,Nicky,Punt,Bucknell,Patriot League,D1,Midfielder,1
+fh_1d5ef322abc5,Elodie,Nevitt,Bucknell,Patriot League,D1,Forward,0
+fh_e466d300c064,Mallory,Clark,Bucknell,Patriot League,D1,Forward,0
+fh_a33fe7f3eed9,Kira,Leclercq,Bucknell,Patriot League,D1,Defender,1
+fh_3e269eb4dfcb,Saskia,de Koster,Bucknell,Patriot League,D1,Forward,0
+fh_1738d13e32b0,Sarah,Althouse,Bucknell,Patriot League,D1,Goalkeeper,1
+fh_32bfa986b653,Nicole,Moran,Bucknell,Patriot League,D1,Defender,0
+fh_821addc55f34,Alexandra,Shizas,Bucknell,Patriot League,D1,Forward,0
+fh_223c9e8610a0,Abby,Zanelli,Bucknell,Patriot League,D1,Goalkeeper,0
+fh_c73208ed68f7,Mallory,Hudson,Boston U.,Patriot League,D1,Midfielder,0
+fh_ea45922e2e75,Megan,Wetzel,Boston U.,Patriot League,D1,Midfielder,1
+fh_15e5cb01d464,Nicole,Lauro,Boston U.,Patriot League,D1,Midfielder,1
+fh_6d41c08c5000,Lucy,Johnson,Boston U.,Patriot League,D1,Forward,0
+fh_6dd97d109adb,Natalie,Epperson,Boston U.,Patriot League,D1,Forward,0
+fh_ce45c46bbbb2,Amalia,Preece,Boston U.,Patriot League,D1,Midfielder,0
+fh_b1b8c2710614,Kaitlyn,Williams,Boston U.,Patriot League,D1,Forward,0
+fh_44c70b2ac04f,Maggie,Driscoll,Boston U.,Patriot League,D1,Midfielder,1
+fh_4670482ccb06,Bella,Cloutier,Boston U.,Patriot League,D1,Forward,0
+fh_1ee1ddaf9df2,Caitlin,Wong,Boston U.,Patriot League,D1,Midfielder,0
+fh_b5e524625bf5,Martu,Coulo,Boston U.,Patriot League,D1,Midfielder,1
+fh_18b6dafd9d32,Caroline,O'Brien,Boston U.,Patriot League,D1,Forward,1
+fh_06154f35e566,Sophie,Ortyl,Boston U.,Patriot League,D1,Goalkeeper,1
+fh_5ff49983aa6e,Anna,Wilson,Boston U.,Patriot League,D1,Goalkeeper,0
+fh_1eba1c8bf134,Claire,van Kempen,Colgate,Patriot League,D1,Goalkeeper,1
+fh_9ccb8b80cde6,Anna,Lochhead,Colgate,Patriot League,D1,Midfielder,1
+fh_9e1a6590b3c2,Katie,Convey,Colgate,Patriot League,D1,Forward,0
+fh_c2b6cd35253b,Maddie,Rohlfing,Colgate,Patriot League,D1,Midfielder,0
+fh_054a9a1466ef,Morgan,Willis,Colgate,Patriot League,D1,Forward,1
+fh_ea573f79a410,Annie,Lake,Colgate,Patriot League,D1,Defender,1
+fh_97898fb150f1,Augusta,Santarelli,Colgate,Patriot League,D1,Defender,0
+fh_9e9ad88ac9de,Ahria,Dhillon,Colgate,Patriot League,D1,Defender,1
+fh_45867ebab95c,Dani,Palmer,Colgate,Patriot League,D1,Forward,1
+fh_4c39111105d8,Elicia,Bikhazi-Green,Colgate,Patriot League,D1,Midfielder,0
+fh_06e399591f7a,Caroline,Rotteveel,Colgate,Patriot League,D1,Forward,0
+fh_9be051e18b94,Grace,Schmelzinger,Colgate,Patriot League,D1,Midfielder,1
+fh_81e69e03da64,Kennedy,Glinn,Colgate,Patriot League,D1,Goalkeeper,0
+fh_11f2f44ed03e,Ava,Drexler-Amey,James Madison,Mid-American Conference,D1,Midfielder,1
+fh_5570958967f6,Puck,Jansen,James Madison,Mid-American Conference,D1,Defender,1
+fh_33be7c3ffd07,Lilly,Turner,James Madison,Mid-American Conference,D1,Forward,0
+fh_597d1034966e,Kenzie,King,James Madison,Mid-American Conference,D1,Defender,0
+fh_96952ec3251e,Maddie,Tierney,James Madison,Mid-American Conference,D1,Defender,1
+fh_99bfbe0f74e3,Azul,Covarrubias,James Madison,Mid-American Conference,D1,Defender,1
+fh_6b65c5813157,Madelief,Molier,James Madison,Mid-American Conference,D1,Forward,1
+fh_5a32e4a03362,Avery,Ruckman,James Madison,Mid-American Conference,D1,Defender,0
+fh_e85b12849f32,Anna,Collinge,James Madison,Mid-American Conference,D1,Midfielder,0
+fh_3f97e6fce6d5,Elena,Giangaspero,James Madison,Mid-American Conference,D1,Forward,0
+fh_89a9b3de608d,Sydney,Raguini,James Madison,Mid-American Conference,D1,Forward,0
+fh_ee5c21e4a051,Astrid,Van Triest,James Madison,Mid-American Conference,D1,Midfielder,0
+fh_c54b69d5d09c,Lila,Harlock,James Madison,Mid-American Conference,D1,Midfielder,0
+fh_7b70f150f0ad,Callen,Todd,James Madison,Mid-American Conference,D1,Defender,0
+fh_f468050cc4fd,Julie,Narleski,James Madison,Mid-American Conference,D1,Forward,1
+fh_2027bf57b00f,Skyler,Brown,James Madison,Mid-American Conference,D1,Midfielder,1
+fh_f2f16809eaab,Jola,Ollrogge,James Madison,Mid-American Conference,D1,Defender,1
+fh_1a88fa23ec46,Lilly,Sweeney,James Madison,Mid-American Conference,D1,Goalkeeper,0
+fh_24b9f9e268bc,Molly,Schreiner,James Madison,Mid-American Conference,D1,Goalkeeper,1
+fh_6804f82af917,Hannah,Popolis,James Madison,Mid-American Conference,D1,Goalkeeper,0
+fh_72d7d0123e83,Emma,Livingston,App State,Mid-American Conference,D1,Midfielder,0
+fh_0d984a622bcf,Baylie,Phillips,App State,Mid-American Conference,D1,Midfielder,0
+fh_c68c38f34845,Kate,Richardson,App State,Mid-American Conference,D1,Forward,1
+fh_18ec9b077eaf,Sarah,Callery,App State,Mid-American Conference,D1,Defender,0
+fh_b073394b2e32,Frederique,Grimbergen,App State,Mid-American Conference,D1,Midfielder,1
+fh_010eadffee63,Sarah,Perkins,App State,Mid-American Conference,D1,Defender,1
+fh_d143470116cd,Henriette,Stegen,App State,Mid-American Conference,D1,Forward,0
+fh_dcff3ad0a34e,Carlotta,Fabian,App State,Mid-American Conference,D1,Forward,0
+fh_35b88bd5e832,Kassie,Paul,App State,Mid-American Conference,D1,Midfielder,1
+fh_0f1339967691,Samantha,Connors,App State,Mid-American Conference,D1,Midfielder,1
+fh_17bbc4584fd2,Hadley,Kuzmicky,App State,Mid-American Conference,D1,Forward,1
+fh_7227c7367b08,Lise,Boekaar,App State,Mid-American Conference,D1,Midfielder,1
+fh_ad313e494231,Calista,Schwartz,App State,Mid-American Conference,D1,Defender,1
+fh_a23b15f710cc,Claire,Grenis,App State,Mid-American Conference,D1,Goalkeeper,1
+fh_20cf101306de,Dakota,Anderson,App State,Mid-American Conference,D1,Goalkeeper,0
+fh_720f21d637f5,Kelsey,Felix,Lock Haven,Atlantic 10 Conference,D1,Goalkeeper,1
+fh_20e783c33cb2,Madison,Friend,Lock Haven,Atlantic 10 Conference,D1,Forward,1
+fh_dbba700256ba,Maddy,Huston,Lock Haven,Atlantic 10 Conference,D1,Forward,0
+fh_4945c145d31c,Megan,Beppler,Lock Haven,Atlantic 10 Conference,D1,Defender,0
+fh_f5ad7f795bba,Aubrey,Richards,Lock Haven,Atlantic 10 Conference,D1,Forward,0
+fh_d1de70eef6a0,Shay,Dyer,Lock Haven,Atlantic 10 Conference,D1,Forward,0
+fh_3e738693cc0a,Florance,de Kroon,Lock Haven,Atlantic 10 Conference,D1,Defender,0
+fh_8cb4d6ced51c,Kendall,Siegle,Lock Haven,Atlantic 10 Conference,D1,Midfielder,1
+fh_3eca485e42ca,Rylee,Wassmer,Lock Haven,Atlantic 10 Conference,D1,Defender,1
+fh_1d4b59d3b83a,Cyan,Kvacky,Lock Haven,Atlantic 10 Conference,D1,Defender,0
+fh_cbad50760b30,Paula,Sigley,Lock Haven,Atlantic 10 Conference,D1,Defender,1
+fh_5246c6cd4b0c,Taryn,Dolka,Lock Haven,Atlantic 10 Conference,D1,Goalkeeper,0
+fh_ae85fdbec8aa,Gwen,Hershberger,Ohio,Mid-American Conference,D1,Goalkeeper,0
+fh_68074570788d,Natalie,LaFleur,Ohio,Mid-American Conference,D1,Forward,1
+fh_346bd9b443c0,Katie,Cole,Ohio,Mid-American Conference,D1,Midfielder,0
+fh_84a1816afce0,Tiana,Nhamoinesu,Ohio,Mid-American Conference,D1,Forward,1
+fh_c10688be598d,Marie,De Grande,Ohio,Mid-American Conference,D1,Midfielder,0
+fh_28bf0932130c,Annie,Ryan,Ohio,Mid-American Conference,D1,Midfielder,0
+fh_06f9dd31646f,Sasha,Dikotla,Ohio,Mid-American Conference,D1,Forward,1
+fh_a5253113c699,Tori,Miller,Ohio,Mid-American Conference,D1,Midfielder,0
+fh_e8a2ee07f5ad,Addy,Basile,Ohio,Mid-American Conference,D1,Forward,0
+fh_04c7db446ab3,Adi,Geer,Ohio,Mid-American Conference,D1,Forward,0
+fh_ef566ba69649,Mia,Scheulen,Ohio,Mid-American Conference,D1,Forward,0
+fh_7fc97e1a5d3b,Karley,DuCoin,Ohio,Mid-American Conference,D1,Forward,0
+fh_620d409c2024,Iona,Roderick,Ohio,Mid-American Conference,D1,Midfielder,0
+fh_9e58540d7b3c,Emily,Beitzel,Ohio,Mid-American Conference,D1,Midfielder,1
+fh_d76ed6bf6951,Aaliyah,Edwards,Ohio,Mid-American Conference,D1,Forward,0
+fh_e9c00c97e235,Ash,Stephenson,Ohio,Mid-American Conference,D1,Goalkeeper,1
