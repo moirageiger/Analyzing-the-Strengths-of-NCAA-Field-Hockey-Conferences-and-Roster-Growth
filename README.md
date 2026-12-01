@@ -10,7 +10,7 @@ These are the following Python library requirements needed to run the Jupyter no
 - Scikit-learn
 
 # Instructions
-This notebook is set up to run cell by cell through the data analyzing and machine learning visualization process of 3 NCAA field hockey datasets. It is divided up into sections numbered 1-13 of what part of the process you are currently in. The markdown titles along with the comments within the Python code itself explain my thought process at the time of code creation, showing why I was taking that certain direction or what went unexpected. The final portion (13) saves all important artifacts, including results from calculations and other analyses and data used to generate figures and tables, into a folder for reference once the notebook is complete.
+This notebook is set up to run cell by cell through the data analyzing and machine learning visualization process of 3 NCAA field hockey datasets. Run ncaa_field_hockey_ml_project to access the main notebook. It is divided up into sections numbered 1-13 of what part of the process you are currently in. The markdown titles along with the comments within the Python code itself explain my thought process at the time of code creation, showing why I was taking that certain direction or what went unexpected. The final portion (13) saves all important artifacts, including results from calculations and other analyses and data used to generate figures and tables, into a folder for reference once the notebook is complete. This is displayed through all of the accompanying CSV files in this repository.
 
 # References and AI Usage Statement
 
