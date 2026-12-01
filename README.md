@@ -1,0 +1,2 @@
+# Analyzing-the-Strengths-of-NCAA-Field-Hockey-Conferences-and-Roster-Growth
+This project applies data analysis and machine learning techniques to NCAA field hockey player statistics to identify trends in player performance, roster composition, and conference differences. The following code includes a Jupyter notebook that walks the user step by step throughout the data cleaning, merging, and analyzing process.
